@@ -2,6 +2,11 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-01: corrige el aviso automático de cambios (Camilo)
+- **Qué:** el aviso ahora consulta a la API los archivos de cada commit.
+- **Por qué:** el evento de push no siempre trae esa lista y el primer aviso falló (`c.added is not iterable`).
+- **Dónde:** `.github/workflows/avisar-cambios.yml`.
+
 ## 2026-11-01: creación del repositorio compartido (Camilo)
 - **Qué:** repositorio privado `grupo26-alerta-temprana-insolvencia` con todo el contexto del proyecto aprobado
   (opción A):

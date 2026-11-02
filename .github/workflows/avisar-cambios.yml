@@ -34,8 +34,12 @@ jobs:
 
             // Arma el resumen: título de cada commit con enlace y los archivos tocados
             const lineas = commits.map(c => `- [${c.id.slice(0, 7)}](${c.url}) ${c.message.split('\n')[0]}`);
+            // El evento no siempre trae los archivos de cada commit: se consultan a la API (máximo 20 commits)
             const archivos = new Set();
-            for (const c of commits) for (const f of [...c.added, ...c.modified, ...c.removed]) archivos.add(f);
+            for (const c of commits.slice(0, 20)) {
+              const det = await github.rest.repos.getCommit({ owner, repo, ref: c.id });
+              for (const f of det.data.files || []) archivos.add(f.filename);
+            }
             const lista = [...archivos].slice(0, 40).map(f => `\`${f}\``).join(', ');
             const otros = equipo.filter(u => u.toLowerCase() !== autor.toLowerCase()).map(u => '@' + u).join(' ');
 

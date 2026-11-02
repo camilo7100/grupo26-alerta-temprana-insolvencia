@@ -37,7 +37,7 @@ Las guías posteriores se agregan aquí cuando Coursera las desbloquee.
   - **Despliegue de riesgos (50 %):** niveles coherentes con el proyecto y entre sí.
   - **Ponderación (50 %):** dos metodologías coherentes (por ejemplo, AMEF y matriz de probabilidad e impacto),
     clasificación por RPN y acciones realizables.
-- **Insumo:** `docs/proyecto.md`, sección 6.
+- **Insumo:** `docs/riesgos.md` (registro completo y plan de respuesta) y `docs/proyecto.md`, sección 6.
 
 ## Guía 4: preprocesamiento de datos
 - **Parte I, calidad:** fuentes y granularidad; dimensiones de valor del dato (fidelidad, integridad, accesibilidad,

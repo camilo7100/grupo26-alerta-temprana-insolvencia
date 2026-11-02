@@ -8,6 +8,7 @@ cartera comercial de un banco, con datos públicos de **todas las industrias** (
 1. `README.md`: el centro. Cómo está todo hoy (decisión, resultados, entregas, datos, cómo colaborar).
 2. `docs/proyecto.md`: definición vigente del proyecto (problema, solución, métricas, riesgos, sustento).
 3. `docs/curso_y_entregas.md`: qué pide cada guía, fechas, rúbricas y retroalimentación recibida.
+   `docs/riesgos.md`: registro de riesgos vigente (RBS y AMEF).
 4. Las primeras entradas de `CAMBIOS.md`.
 5. Solo los archivos de la tarea: `datos/LEEME_DATOS.md` si es de datos; `docs/retroalimentacion/` si es de corregir.
 

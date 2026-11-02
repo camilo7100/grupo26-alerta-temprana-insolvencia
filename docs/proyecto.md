@@ -71,6 +71,8 @@ Actualizado el 1 de noviembre de 2026 (incluye el hallazgo de la fecha de admisi
 - **Subcaso de construcción:** el modelo de todas las industrias evaluado en CIIU 41-43 y 68 (continuidad con la Guía 2).
 
 ## 6. Riesgos principales (insumo para la RBS y la AMEF de la Guía 3)
+El registro completo y vigente, con 23 riesgos valorados con la AMEF, el plan de respuesta y la matriz de probabilidad
+e impacto, está en `docs/riesgos.md`. Los cuatro riesgos altos son 1.1.1, 1.1.2, 2.1.1 y 3.1.1. Resumen:
 Los comentarios del evaluador son, en sí mismos, riesgos de nivel 3 con RPN alto:
 - **Datos:**
   - sesgo de supervivencia: el 14,5 % de los procesos sale de la base en dos años (aperturas de 2023: −39 %);

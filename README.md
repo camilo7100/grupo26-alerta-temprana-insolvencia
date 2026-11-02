@@ -32,6 +32,7 @@ provisionar. Detalle completo en [`docs/proyecto.md`](docs/proyecto.md).
 |---|---|
 | `CLAUDE.md` / `AGENTS.md` | Instrucciones cortas y orden de lectura para personas y asistentes de IA |
 | `docs/proyecto.md` | Definición vigente: problema, solución, decisiones por alerta, métricas, riesgos, sustento académico |
+| `docs/riesgos.md` | Registro de riesgos vigente (RBS, AMEF, plan de respuesta), base de la Guía 3 |
 | `docs/curso_y_entregas.md` | Qué pide cada guía, fechas, rúbricas, calificaciones y qué corregir |
 | `docs/aprendizajes_guia2.md` | Pruebas, fuentes verificadas, riesgos y literatura de la Guía 2 |
 | `docs/retroalimentacion/` | Retroalimentación completa de los evaluadores (Guías 1 y 2) |
@@ -48,7 +49,7 @@ vivienda de la Guía 2 ni datos de personas.
 |---|---|---|---|---|
 | 1 | Carta del proyecto y problema de negocio | 18 oct | 90 % | `entregas/guia1/` |
 | 2 | Planteamiento del problema de analytics | 25 oct | 94 % | `entregas/guia2/` |
-| 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | En curso (Drive) | `entregas/guia3/` cuando se envíe |
+| 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Borrador de 6 páginas listo para revisar en Drive; registro en `docs/riesgos.md` | `entregas/guia3/` cuando se envíe |
 | Video | Avance del anteproyecto | 1 nov, 23:59 | En curso | — |
 | 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Por empezar | — |
 | Anteproyecto | Documento final | 25 nov (miércoles de la semana 8) | Por empezar | — |

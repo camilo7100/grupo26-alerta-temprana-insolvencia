@@ -2,6 +2,16 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-01: registro de riesgos de la Guía 3 (Camilo)
+- **Qué:** `docs/riesgos.md`, con la RBS de 3 niveles, la AMEF de 23 riesgos y el plan de respuesta.
+  - **Niveles:** 4 altos (1.1.1 etiqueta tardía, 1.1.2 sesgo de supervivencia, 2.1.1 fuga por fecha, 3.1.1 valor de
+    negocio no demostrado), 13 medios y 6 bajos.
+  - **Segunda metodología:** probabilidad × impacto en horas. Spearman de 0,90 con el RPN y los mismos cinco primeros.
+  - **Exposición esperada:** 305 h sin tratamiento y 189 h con el plan, que cuesta 64 h y cabe en las 320 h.
+- **Por qué:** es la base de la entrega de la Guía 3. El Word de 6 páginas se comparte por Drive y no se sube al
+  repositorio; el PDF va a `entregas/guia3/` cuando se envíe.
+- **Dónde:** `docs/riesgos.md`; referencias en `docs/proyecto.md`, `README.md`, `docs/curso_y_entregas.md` y `CLAUDE.md`.
+
 ## 2026-11-01: la etiqueta se arma con la fecha de admisión y se mide el sesgo de supervivencia (Camilo)
 - **Qué:** se revisaron los cortes de la base de insolvencia. Supersociedades publica cortes mensuales desde julio de 2024.
   - **Etiqueta tardía:** en las reorganizaciones en ejecución (56 % de la base), el "año de apertura" es el año del

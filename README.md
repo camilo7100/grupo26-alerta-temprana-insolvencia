@@ -22,6 +22,8 @@ provisionar. Detalle completo en [`docs/proyecto.md`](docs/proyecto.md).
 
 - **Panel:** 187.622 empresa-año, 37.165 empresas y 1.531 eventos (2018-2024).
 - **Lectura honesta:** el valor está en detectar eventos. La ventaja en deuda es pequeña y cambia según el año.
+- **Etiqueta corregida** con la fecha del auto de admisión: 1.059 eventos, AUC 0,85 y 56 % de las quiebras al revisar el
+  10 %. Es la que se usa en adelante; detalle en `datos/LEEME_DATOS.md`.
 - **Tamaño del problema:** cartera comercial de 414 billones de pesos, con 21,4 billones (5,2 %) en categorías C a E
   (Superfinanciera, junio de 2026).
 

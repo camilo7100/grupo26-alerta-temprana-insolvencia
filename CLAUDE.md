@@ -34,6 +34,8 @@ Desde `datos/`, con Python 3 (pandas, pyarrow, scikit-learn, requests, openpyxl)
 - En los NIIF del portal las tildes llegan como un carácter dañado (U+FFFD): los conceptos con tilde se piden con
   `LIKE` y se normalizan al leer (`descargar_conceptos_con_tilde.py`, `microanalisis.py`).
 - 2015 y 2016 usan otros nombres de concepto: el panel empieza en 2017-2018.
-- La base de insolvencia solo trae procesos vigentes y el año de apertura: sesgo de supervivencia; archivar cada corte mensual.
+- La base de insolvencia solo trae procesos vigentes (14,5 % sale en dos años): unir y archivar los cortes mensuales.
+- Su campo de año es el del acuerdo en las reorganizaciones en ejecución: la etiqueta se arma con la fecha del auto de
+  admisión (corte de octubre de 2026 en adelante).
 - Solo el 49 % de los procesos de insolvencia cruza por NIT con los NIIF.
 - La meta de la Guía 2 (77 % de deuda en riesgo) salió de 60 eventos y no se sostiene con origen móvil (54 % frente a 50 %).

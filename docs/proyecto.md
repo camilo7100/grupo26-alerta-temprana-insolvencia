@@ -1,6 +1,6 @@
 # Definición vigente del proyecto (opción A)
 
-Actualizado el 1 de noviembre de 2026. Lo que aquí dice "propuesta" aún no lo ha cerrado el equipo.
+Actualizado el 1 de noviembre de 2026 (incluye el hallazgo de la fecha de admisión). Lo que aquí dice "propuesta" aún no lo ha cerrado el equipo.
 
 ## 1. Problema de negocio
 - **Patrocinador:** vicepresidencia de Riesgo de un banco colombiano (escenario de referencia; no se usan datos internos).
@@ -15,7 +15,9 @@ Actualizado el 1 de noviembre de 2026. Lo que aquí dice "propuesta" aún no lo 
 
 ## 2. Problema de analytics y solución
 - **Unidad:** empresa-año.
-- **Variable objetivo:** apertura de un proceso de insolvencia (base de Supersociedades) en el año t+1.
+- **Variable objetivo:** admisión a un proceso de insolvencia (base de Supersociedades) en el año t+1, con la **fecha del
+  auto de admisión** (desde el corte de octubre de 2026). El campo de año de la base no sirve solo: en las
+  reorganizaciones en ejecución es el año del acuerdo, en promedio 1,3 años después de la admisión.
 - **Variables:** razones financieras NIIF del año t:
   - apalancamiento, liquidez, efectivo, ganancias acumuladas y deuda financiera sobre activos;
   - tamaño;
@@ -62,14 +64,17 @@ Actualizado el 1 de noviembre de 2026. Lo que aquí dice "propuesta" aún no lo 
   - Por macrosector: servicios 452, comercio 419, manufactura 381, construcción 310, agropecuario 117, transporte 67 y
     minería 55.
 - **Universo:** entre 19.000 y 31.000 empresas reportan NIIF cada año.
+- **Con la etiqueta corregida** (fecha de admisión): 1.059 eventos, AUC 0,85 y 56 % de los eventos al revisar el 10 %.
+  Con la etiqueta original eran 1.531 eventos, AUC 0,83 y 48 %; el 62 % de esos eventos ya estaba admitido en el año
+  de sus estados.
 - **Validación:** tabla por año en `datos/LEEME_DATOS.md`.
 - **Subcaso de construcción:** el modelo de todas las industrias evaluado en CIIU 41-43 y 68 (continuidad con la Guía 2).
 
 ## 6. Riesgos principales (insumo para la RBS y la AMEF de la Guía 3)
 Los comentarios del evaluador son, en sí mismos, riesgos de nivel 3 con RPN alto:
 - **Datos:**
-  - sesgo de supervivencia (la base solo trae procesos vigentes);
-  - solo se conoce el año de apertura;
+  - sesgo de supervivencia: el 14,5 % de los procesos sale de la base en dos años (aperturas de 2023: −39 %);
+  - etiqueta tardía: el año de la base mide el acuerdo, no la admisión, en el 56 % de los procesos;
   - cruce por NIT parcial (49 %);
   - empresas que dejan de reportar;
   - cambios de formato del portal.
@@ -85,8 +90,9 @@ Los comentarios del evaluador son, en sí mismos, riesgos de nivel 3 con RPN alt
 - **Tiempo y gente:** ocho semanas; dependencia de una persona en la modelación.
 - **Legal:** licencias de datos abiertos; empresas identificadas; explicabilidad ante comité y supervisor.
 - **Acciones para los RPN altos:**
+  - etiqueta con la fecha del auto de admisión;
+  - unir los cortes mensuales desde julio de 2024 y archivar los nuevos;
   - fecha de radicación como fecha de alerta;
-  - archivo mensual de la base de insolvencia;
   - retroprueba con origen móvil;
   - protocolo de modo sombra.
 

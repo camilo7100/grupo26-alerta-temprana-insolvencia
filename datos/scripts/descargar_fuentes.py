@@ -103,16 +103,24 @@ for ident, (nombre, conceptos) in CONCEPTOS.items():
         pd.DataFrame(filas).to_parquet(destino)
         log(f'ok {nombre}_{anio}: {len(filas)} filas')
 # 3) Base de procesos de insolvencia de Supersociedades (Excel, corte mensual; no está en datos.gov.co).
-# Se fija el corte de julio de 2026 para reproducir los resultados; los cortes nuevos se publican en
-# https://www.supersociedades.gov.co/es/web/procedimientos-de-insolvencia/informes y se guardan con su propio nombre.
-INSOLVENCIA = ('https://www.supersociedades.gov.co/documents/58444/9506465/Base-Soporte-Insolvencia-2026-CORTE-JULIO.xlsx/'
-               '9ee80a0e-b541-9ad4-8ef2-0630089335e3?version=1.0&t=1783363829888')
-destino = os.path.join(CRUDOS, 'supersociedades_insolvencia_corte_2026-07.xlsx')
-if os.path.exists(destino):
-    log('ya existe supersociedades_insolvencia_corte_2026-07')
-else:
-    r = get(INSOLVENCIA)
+# Los cortes se publican en https://www.supersociedades.gov.co/es/web/procedimientos-de-insolvencia/informes
+# (hay cortes mensuales desde julio de 2024). Se fijan tres para reproducir los resultados:
+# - julio de 2026: el que usa microanalisis.py;
+# - julio de 2024: para medir el sesgo de supervivencia (procesos terminados que salen de la base);
+# - octubre de 2026: el primero que trae la fecha exacta del auto de admisión (19 columnas en vez de 15).
+DOC = 'https://www.supersociedades.gov.co/documents/58444/'
+CORTES = {
+    'corte_2026-07': DOC + '9506465/Base-Soporte-Insolvencia-2026-CORTE-JULIO.xlsx/9ee80a0e-b541-9ad4-8ef2-0630089335e3?version=1.0&t=1783363829888',
+    '2024-CORTE-JULIO': DOC + '7803983/Base-Soporte-Insolvencia-2024-CORTE-JULIO.xlsx/2927259f-45e3-24ea-9f53-a76e48b3ec26?version=3.0&t=1725573681147',
+    '2026-CORTE-OCTUBRE': DOC + '9506465/Base-Soporte-Insolvencia-2026-CORTE-OCTUBRE.xlsx/3505ebea-c49e-c42f-00ea-48b443a1bc39?version=1.0&t=1791380389241',
+}
+for nombre, url in CORTES.items():
+    destino = os.path.join(CRUDOS, f'supersociedades_insolvencia_{nombre}.xlsx')
+    if os.path.exists(destino):
+        log(f'ya existe supersociedades_insolvencia_{nombre}')
+        continue
+    r = get(url)
     with open(destino, 'wb') as f:
         f.write(r.content)
-    log(f'ok supersociedades_insolvencia_corte_2026-07 {len(r.content) / 1e6:.1f} MB')
+    log(f'ok supersociedades_insolvencia_{nombre} {len(r.content) / 1e6:.1f} MB')
 log('descarga terminada')

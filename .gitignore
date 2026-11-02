@@ -2,6 +2,7 @@
 datos/crudos/
 datos/procesados/*
 !datos/procesados/microanalisis_resultados.txt
+!datos/procesados/micro_etiqueta_resultados.txt
 
 # Editables de las entregas: se trabajan en Drive
 *.docx
@@ -10,7 +11,6 @@ datos/procesados/*
 *.xls
 *.pptx
 ~$*
-
 # Archivos temporales y de entorno
 __pycache__/
 *.pyc

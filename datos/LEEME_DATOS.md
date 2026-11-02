@@ -27,6 +27,8 @@ python -I scripts/microanalisis.py
   2. Los tres conceptos de resultados cuyo nombre lleva tilde.
   3. La carátula (CIIU, ciudad, estado).
   4. El panel `procesados/panel_todas_industrias.parquet` y `procesados/microanalisis_resultados.txt`.
+- **Calidad de la etiqueta (recomendado):** `python -I scripts/micro_etiqueta_fecha_admision.py` mide el sesgo de
+  supervivencia entre cortes y reestima el modelo con la fecha exacta de admisión (sección 4).
 - **Opcional:** `python -I scripts/micro_eventos_todas_industrias.py` (conteos de eventos por año y macrosector) y
   `python -I scripts/micro_secop_cobertura.py` (consulta SECOP II; tarda unos 5 minutos).
 - **Qué se debe obtener:** los números de la sección 4. Si no coinciden, la fuente cambió (ver sección 3).
@@ -43,7 +45,9 @@ cada una está en `https://www.datos.gov.co/d/<id>`.
 | `supersociedades_niif_balance_AAAA.parquet` (2017-2025) | Supersociedades, estado de situación financiera NIIF, [`pfdp-zks5`](https://www.datos.gov.co/d/pfdp-zks5) | API filtrada: `periodo='Periodo Actual'`, 15 conceptos, por año de `fecha_corte` | 2018-2025: 258.000 a 849.000 filas y 19.414 a 31.396 empresas por año (2017: 203 empresas); 50 MB en total | Activos, pasivos, liquidez, efectivo, deuda financiera, ganancias acumuladas |
 | `supersociedades_niif_resultados_AAAA.parquet` y `..._tildes_AAAA.parquet` | Supersociedades, estado de resultados NIIF, [`prwj-nzxa`](https://www.datos.gov.co/d/prwj-nzxa) | Igual; los conceptos con tilde se piden con `LIKE` | 2018-2025: 105.000 a 311.000 filas y unas 29.000 empresas por año; 33 MB | Ingresos, utilidad operativa, costos financieros, utilidad neta |
 | `supersociedades_caratula_conceptos_clave.parquet` | Supersociedades, carátula NIIF, [`6hqw-m3dm`](https://www.datos.gov.co/d/6hqw-m3dm) | API: CIIU, ciudad, departamento, NIT, estado, fecha de constitución, razón social, tipo societario | 2.658.667 filas, 44.501 empresas; 26 MB | Sector (CIIU), ubicación y estado |
-| `supersociedades_insolvencia_corte_2026-07.xlsx` | Supersociedades, base de procesos de insolvencia, [página de informes](https://www.supersociedades.gov.co/es/web/procedimientos-de-insolvencia/informes); [archivo del corte de julio de 2026](https://www.supersociedades.gov.co/documents/58444/9506465/Base-Soporte-Insolvencia-2026-CORTE-JULIO.xlsx/9ee80a0e-b541-9ad4-8ef2-0630089335e3?version=1.0&t=1783363829888) | Descarga directa del Excel (578.537 bytes) | 5.603 procesos vigentes, 15 columnas (NIT, CIIU, macrosector, ciudad, proceso, año de apertura, activo, pasivo, empleos) | **Variable objetivo** |
+| `supersociedades_insolvencia_corte_2026-07.xlsx` | Supersociedades, base de procesos de insolvencia, [página de informes](https://www.supersociedades.gov.co/es/web/procedimientos-de-insolvencia/informes) (cortes mensuales desde julio de 2024); [archivo del corte de julio de 2026](https://www.supersociedades.gov.co/documents/58444/9506465/Base-Soporte-Insolvencia-2026-CORTE-JULIO.xlsx/9ee80a0e-b541-9ad4-8ef2-0630089335e3?version=1.0&t=1783363829888) | Descarga directa del Excel (578.537 bytes) | 5.603 procesos vigentes, 15 columnas (NIT, CIIU, macrosector, ciudad, proceso, año de apertura, activo, pasivo, empleos) | **Variable objetivo** |
+| `supersociedades_insolvencia_2026-CORTE-OCTUBRE.xlsx` | Mismo origen, corte de octubre de 2026 | Descarga directa (784.022 bytes) | 5.699 procesos, **19 columnas**: agrega la fecha del auto de admisión, la fecha de la reorganización en ejecución y el número del auto | **Fecha exacta del evento** |
+| `supersociedades_insolvencia_2024-CORTE-JULIO.xlsx` | Mismo origen, corte de julio de 2024 | Descarga directa | 4.690 procesos, 15 columnas | Medir el sesgo de supervivencia |
 | `supersociedades_10000_empresas_mas_grandes.csv` | [`6cat-2gcs`](https://www.datos.gov.co/d/6cat-2gcs) | CSV completo | 50.000 filas (10.000 por año, 2021-2025), 14 columnas; 7 MB | Validación cruzada de cifras y macrosector |
 | `supersociedades_sujetos_obligados.csv` | [`dd55-74ss`](https://www.datos.gov.co/d/dd55-74ss) | CSV completo | 161.771 filas, 2021-2025, 9 columnas; 26 MB | Universo vigilado y tipo de supervisión |
 | `superfinanciera_cartera_comercial_municipio.parquet` | Superfinanciera, captaciones y colocaciones por municipio, [`u2wk-tfe3`](https://www.datos.gov.co/d/u2wk-tfe3) | CSV completo (125 MB, 80 columnas), del que se guardan 20 columnas: identificación, cartera total, cartera comercial A-E y provisiones | 323.467 filas, trimestral de junio de 2006 a diciembre de 2025 (el portal llega a junio de 2026 por API); 17 MB | **Tamaño del problema** (cartera comercial y calidad) |
@@ -69,8 +73,9 @@ obligados traen correos y direcciones de notificación de empresas: no se usan e
 | NIIF | NIT con formatos distintos (puntos, guiones, dígito de verificación) | Se dejan solo los dígitos (`nit_i`) |
 | NIIF | Valores extremos y divisiones por cero en las razones | Recorte en los percentiles 1 y 99; indicador de faltante para margen y cobertura |
 | Carátula | CIIU y ciudad solo desde 2020 | Se usa el último CIIU conocido de cada empresa |
-| Insolvencia | Solo procesos **vigentes** (los terminados salen de la base): sesgo de supervivencia | Archivar cada corte mensual; declararlo como riesgo |
-| Insolvencia | Solo el **año** de apertura, sin fecha exacta | Horizonte anual (evento en t+1) |
+| Insolvencia | Solo procesos **vigentes**: el 14,5 % de los procesos del corte de julio de 2024 ya no está en el de julio de 2026, y las aperturas de 2023 pasan de 1.036 a 637 (−39 %) | Unir los cortes mensuales publicados desde julio de 2024 y archivar cada corte nuevo; declarar el sesgo anterior a 2024 |
+| Insolvencia | El campo `AÑO_DE_APERTURA_CELEBRACION` es el año de admisión en los trámites, pero en las **reorganizaciones en ejecución** (56 % de la base) es el año en que se celebró el acuerdo, en promedio 1,3 años después de la admisión. El 62 % de los eventos del panel (949 de 1.531) ya estaba admitido en el año de sus estados o antes | Usar la **fecha del auto de admisión** (desde el corte de octubre de 2026) y excluir los estados del año de admisión en adelante (`micro_etiqueta_fecha_admision.py`) |
+| Insolvencia | Hasta septiembre de 2026 los cortes solo traían el año; desde octubre de 2026 el Excel pasó de 15 a 19 columnas | Leer las columnas por nombre, no por posición |
 | Insolvencia | Solo el 49 % de los procesos cruza por NIT con los NIIF (empresas pequeñas que no reportan) | Se reporta la cobertura; el universo del modelo son quienes reportan NIIF |
 | Insolvencia | Los encabezados traen el carácter dañado | Se limpian al leer |
 | 10.000 más grandes | Montos como texto con `$` y en billones | Solo para validación |
@@ -121,6 +126,14 @@ año previo):
 | Procesos | 633 | 630 | 648 | 637 | 916 | 1.055 | 730 | 5.249 |
 | Con NIIF previo | 271 | 259 | 290 | 245 | 291 | 285 | 161 | 1.802 |
 
+**Calidad de la etiqueta** (`procesados/micro_etiqueta_resultados.txt`):
+- **Supervivencia:** 679 de 4.690 procesos (14,5 %) salieron de la base entre julio de 2024 y julio de 2026.
+- **Fecha de admisión:** con la etiqueta corregida (evento = admisión en t+1, sin estados posteriores a la admisión)
+  quedan **1.059 eventos** (109, 113, 166, 202 y 198 en 2020-2024).
+  - AUC promedio: **0,852** frente a 0,831 de la etiqueta original.
+  - Eventos detectados al revisar el 10 %: **55,8 %** frente a 47,8 %.
+  - El modelo sigue siendo viable y la etiqueta corregida es la que debe usarse.
+
 **SECOP II:**
 - **Cobertura:** el 19,4 % de las empresas con evento (297) y el 13,7 % de las sin evento firmaron contratos desde 2017.
 - **Señal:** entre las contratistas con evento, los contratos pasan de 3,35 (año t-1) a 2,83 (año previo al evento).
@@ -141,9 +154,10 @@ año previo):
 ## 6. Scripts (`scripts/`)
 | Script | Qué hace |
 |---|---|
-| `descargar_fuentes.py` | Baja todas las fuentes de la sección 2 salvo los conceptos con tilde, la carátula y SECOP |
+| `descargar_fuentes.py` | Baja todas las fuentes de la sección 2 salvo los conceptos con tilde, la carátula y SECOP (incluye los tres cortes de insolvencia) |
 | `descargar_conceptos_con_tilde.py` | Completa los conceptos de resultados con tilde (`LIKE`) |
 | `bajar_caratula.py` | Baja la carátula NIIF |
 | `microanalisis.py` | Construye el panel, las razones y la validación de origen móvil |
 | `micro_eventos_todas_industrias.py` | Cuenta empresas que reportan y eventos por año y macrosector |
 | `micro_secop_cobertura.py` | Mide la cobertura y la señal de SECOP II sobre el panel |
+| `micro_etiqueta_fecha_admision.py` | Mide el sesgo de supervivencia entre cortes y compara la etiqueta original con la de fecha de admisión |

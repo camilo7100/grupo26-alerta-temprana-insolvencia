@@ -2,6 +2,21 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-01: la etiqueta se arma con la fecha de admisión y se mide el sesgo de supervivencia (Camilo)
+- **Qué:** se revisaron los cortes de la base de insolvencia. Supersociedades publica cortes mensuales desde julio de 2024.
+  - **Etiqueta tardía:** en las reorganizaciones en ejecución (56 % de la base), el "año de apertura" es el año del
+    acuerdo, en promedio 1,3 años después de la admisión. El 62 % de los eventos del panel (949 de 1.531) ya estaba
+    admitido en el año de sus estados o antes.
+  - **Etiqueta corregida:** con la fecha del auto de admisión, que el corte de octubre de 2026 publica por primera vez,
+    quedan 1.059 eventos, AUC 0,852 (antes 0,831) y 55,8 % de eventos al revisar el 10 % (antes 47,8 %).
+  - **Supervivencia:** el 14,5 % de los procesos del corte de julio de 2024 ya no está en el de julio de 2026.
+- **Por qué:** responde de frente al comentario de fuga de información de la Guía 2 y alimenta la AMEF de la Guía 3,
+  donde son riesgos de RPN alto.
+- **Dónde:**
+  - `datos/scripts/micro_etiqueta_fecha_admision.py` (nuevo) y `datos/procesados/micro_etiqueta_resultados.txt`;
+  - `descargar_fuentes.py` baja los cortes de julio de 2024, julio de 2026 y octubre de 2026;
+  - `datos/LEEME_DATOS.md`, `docs/proyecto.md`, `README.md` y `CLAUDE.md`.
+
 ## 2026-11-01: verificación de que los datos se reconstruyen desde cero (Camilo)
 - **Qué:** se corrieron los 4 comandos del instructivo en una carpeta vacía (17 minutos, 37 archivos, 146 MB).
   - El panel y la validación de origen móvil salieron idénticos a los originales: 1.531 eventos y AUC promedio de 0,83.

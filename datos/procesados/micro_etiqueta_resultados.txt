@@ -1,0 +1,8 @@
+Procesos en el corte de jul-2024: 4690 | ya no están en jul-2026: 679 (14.5%)
+Procesos por año de apertura (jul-2024 / jul-2026): {2019: (226, 195), 2020: (279, 215), 2021: (791, 630), 2022: (858, 648), 2023: (1036, 637), 2024: (828, 916)}
+Diferencia media (años) entre el año de la base y el de admisión, por proceso: {'COMERCIO': -2008.0, 'LIQUIDACIÓN JUDICIAL EJECUCION': -0.6, 'LIQUIDACIÓN JUDICIAL EN TRAMITE': 0.0, 'REORGANIZACIÓN EJECUCION': 1.32, 'REORGANIZACIÓN EN TRAMITE': 0.0}
+Eventos del panel: 1531 | con fecha de admisión en el corte de oct-2026: 1503
+Año de la base menos año de admisión: {-7: 2, -6: 1, -5: 1, -4: 2, -3: 1, -2: 2, -1: 1, 0: 544, 1: 388, 2: 239, 3: 213, 4: 86, 5: 20, 6: 3}
+Eventos cuya admisión ocurrió en el año de los estados o antes (estados posiblemente posteriores al evento): 949
+Etiqueta original: eventos 1531 | eventos por año [256, 288, 242, 289, 283] | AUC por año [0.809, 0.823, 0.813, 0.857, 0.846] | AUC promedio ponderado 0.831 | eventos en el 10 % 0.478
+Etiqueta con fecha de admisión: eventos 1059 | eventos por año [109, 113, 166, 202, 198] | AUC por año [0.815, 0.858, 0.837, 0.876, 0.857] | AUC promedio ponderado 0.852 | eventos en el 10 % 0.558

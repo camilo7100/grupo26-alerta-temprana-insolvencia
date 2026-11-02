@@ -161,3 +161,4 @@ año previo):
 | `micro_eventos_todas_industrias.py` | Cuenta empresas que reportan y eventos por año y macrosector |
 | `micro_secop_cobertura.py` | Mide la cobertura y la señal de SECOP II sobre el panel |
 | `micro_etiqueta_fecha_admision.py` | Mide el sesgo de supervivencia entre cortes y compara la etiqueta original con la de fecha de admisión |
+| `micro_cadena_inmobiliaria.py` | Cifras de la cadena de valor inmobiliaria (núcleo CIIU 41-43 y 68 más proveedores de la obra): procesos, cruce con NIIF, supervivencia, etiqueta y origen móvil. Resultados esperados: núcleo 789 procesos 2017-2026, proveedores 328; panel con 458 eventos; AUC 0,80 (etiqueta original) y 0,83 (fecha de admisión) |

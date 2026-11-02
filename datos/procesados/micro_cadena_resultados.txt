@@ -1,0 +1,24 @@
+== Procesos de insolvencia 2017-2026 (corte jul-2026)
+             procesos  con_niif_previo
+grupo                                 
+Núcleo            789              373
+Proveedores       328              136
+Por año (cadena completa):
+anio_ap          2017  2018  2019  2020  2021  2022  2023  2024  2025  2026
+procesos           19    26    37    46   129   132   142   225   227   134
+con_niif_previo     0     1    26    26    70    80    76   102    85    43
+Proveedores por CIIU: {'4663': 99, '4752': 61, '7730': 44, '2511': 33, '7110': 26, '0811': 16, '2410': 11, '2395': 9, '1630': 6, '2392': 6, '0812': 5, '2394': 4, '2399': 4, '2396': 2, '2393': 2}
+
+== Supervivencia: procesos de la cadena en jul-2024: 997 | ya no están en jul-2026: 142 (14.2%)
+
+== Etiqueta en la cadena: diferencia media (años) entre el año de la base y el de admisión, por proceso: {'LIQUIDACIÓN JUDICIAL EJECUCION': -0.5, 'LIQUIDACIÓN JUDICIAL EN TRAMITE': 0.0, 'REORGANIZACIÓN EJECUCION': 1.51, 'REORGANIZACIÓN EN TRAMITE': 0.0}
+Procesos de la cadena por tipo: {'REORGANIZACIÓN EJECUCION': 611, 'LIQUIDACIÓN JUDICIAL EN TRAMITE': 333, 'REORGANIZACIÓN EN TRAMITE': 216, 'LIQUIDACIÓN JUDICIAL EJECUCION': 2}
+
+== Panel 2018-2024: empresa-año de la cadena 61215 | empresas 11748 | eventos 458 (núcleo 333, proveedores 125)
+Eventos de la cadena ya admitidos en el año de sus estados o antes: 268 de 458 (58.5%)
+
+== Origen móvil 2020-2024 evaluado solo en la cadena (revisión del 10 % de la cadena)
+Etiqueta original, entrenado con solo cadena: eventos por año [70, 79, 76, 99, 85] | AUC por año [0.72, 0.788, 0.809, 0.837, 0.801] | AUC ponderado 0.795 | eventos en el 10 % 0.411 | alertas por evento 28.5
+Etiqueta original, entrenado con todas las industrias: eventos por año [70, 79, 76, 99, 85] | AUC por año [0.765, 0.787, 0.809, 0.824, 0.803] | AUC ponderado 0.800 | eventos en el 10 % 0.394 | alertas por evento 30.2
+Etiqueta fecha de admisión, entrenado con solo cadena: eventos por año [36, 38, 59, 64, 64] | AUC por año [0.788, 0.836, 0.799, 0.872, 0.814] | AUC ponderado 0.825 | eventos en el 10 % 0.487 | alertas por evento 37.2
+Etiqueta fecha de admisión, entrenado con todas las industrias: eventos por año [36, 38, 59, 64, 64] | AUC por año [0.771, 0.846, 0.795, 0.86, 0.828] | AUC ponderado 0.823 | eventos en el 10 % 0.479 | alertas por evento 37.9

@@ -49,7 +49,7 @@ vivienda de la Guía 2 ni datos de personas.
 |---|---|---|---|---|
 | 1 | Carta del proyecto y problema de negocio | 18 oct | 90 % | `entregas/guia1/` |
 | 2 | Planteamiento del problema de analytics | 25 oct | 94 % | `entregas/guia2/` |
-| 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Borrador de 6 páginas listo para revisar en Drive; registro en `docs/riesgos.md` | `entregas/guia3/` cuando se envíe |
+| 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Entregada con el alcance del video (cadena de valor inmobiliaria, 26 riesgos); la versión de todas las industrias queda en `docs/riesgos.md` para la ampliación | `entregas/guia3/` cuando se suba el PDF |
 | Video | Avance del anteproyecto | 1 nov, 23:59 | En curso | — |
 | 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Por empezar | — |
 | Anteproyecto | Documento final | 25 nov (miércoles de la semana 8) | Por empezar | — |

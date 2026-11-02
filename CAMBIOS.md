@@ -2,6 +2,20 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-01: Guía 3 ajustada al alcance del video, cadena de valor inmobiliaria (Camilo)
+- **Qué:** `datos/scripts/micro_cadena_inmobiliaria.py` y sus resultados en `datos/procesados/micro_cadena_resultados.txt`.
+  - **Cadena:** núcleo de constructoras e inmobiliarias (CIIU 41-43 y 68) más proveedores de la obra (canteras, minerales
+    no metálicos, siderurgia, estructuras metálicas, comercio de materiales y ferretería, arquitectura e ingeniería,
+    alquiler de maquinaria).
+  - **Cifras:** 789 procesos del núcleo y 328 de proveedores (2017-2026); panel 2018-2024 con 61.215 empresa-año,
+    11.748 empresas y 458 eventos; supervivencia: sale el 14,2 %; el 58,5 % de los eventos ya estaba admitido.
+  - **Modelo:** AUC 0,80 y 41 % de eventos en el 10 % con la etiqueta original; 0,83 y 49 % con la fecha de admisión.
+    Entrenar con todas las industrias y evaluar en la cadena da lo mismo (0,82).
+- **Por qué:** el video de avance ya grabado presenta la cadena de valor inmobiliaria, así que la Guía 3 entregada usa
+  ese alcance (26 riesgos, 5 altos; Spearman de 0,86 con la matriz de probabilidad e impacto). La ampliación a todas las
+  industrias se presentará a la monitoría la semana del 8 de noviembre; su registro sigue en `docs/riesgos.md`.
+- **Dónde:** script nuevo, `.gitignore`, `datos/LEEME_DATOS.md` y `README.md`. El Word y el PDF se comparten por Drive.
+
 ## 2026-11-01: registro de riesgos de la Guía 3 (Camilo)
 - **Qué:** `docs/riesgos.md`, con la RBS de 3 niveles, la AMEF de 23 riesgos y el plan de respuesta.
   - **Niveles:** 4 altos (1.1.1 etiqueta tardía, 1.1.2 sesgo de supervivencia, 2.1.1 fuga por fecha, 3.1.1 valor de

@@ -4,7 +4,7 @@ Actualizado el 1 de noviembre de 2026. **El repositorio no guarda archivos de da
 todo lo necesario para bajarlos de las fuentes oficiales, entender qué trae cada uno, qué fallas tiene y qué resultados
 dio. Si una fuente cambia, este documento y `CAMBIOS.md` dicen qué se esperaba, así que la diferencia es evidente.
 
-## 1. Reconstruir todo en 4 comandos (unos 15 minutos y 200 MB)
+## 1. Reconstruir todo en 4 comandos (unos 17 minutos y 200 MB; verificado desde cero el 1 de noviembre de 2026 con resultados idénticos)
 Requisitos: Python 3.10 o superior con `pandas pyarrow scikit-learn requests openpyxl`
 (`pip install pandas pyarrow scikit-learn requests openpyxl`) e internet. No hace falta cuenta ni clave: todas las
 fuentes son abiertas.

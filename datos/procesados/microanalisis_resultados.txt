@@ -3,12 +3,6 @@ fng_movilizacion_mensual_intermediario.csv | 12,350 filas x 8 columnas | Año: 2
 fng_siniestros_por_ciiu.csv | 5,888 filas x 4 columnas | ano: 2010 a 2025
 fng_siniestros_por_departamento.csv | 515 filas x 4 columnas | ano: 2010 a 2025
 fng_siniestros_por_municipio.csv | 10,368 filas x 4 columnas | ano: 2010 a 2025
-minvivienda_subsidios_asignados.csv | 87,095 filas x 9 columnas | Año de Asignación: 2003 a 2026
-snr_actos_notariales.csv | 61,513 filas x 40 columnas | Fecha: 01/01/2021 a 12/01/2025
-snr_actos_registrales.csv | 2,055 filas x 11 columnas | año: 2021 a 2026
-snr_escrituras_publicas.csv | 264 filas x 6 columnas | a_o: 2018 a 2025
-snr_licencias_urbanisticas.csv | 10,418 filas x 13 columnas | Año: 01/01/2018 a 12/01/2025
-superfinanciera_captaciones_colocaciones_municipio.csv | 323,467 filas x 80 columnas | Fecha de Corte: 30/06/2006 a 31/12/2025
 supersociedades_10000_empresas_mas_grandes.csv | 50,000 filas x 14 columnas | Año de Corte: 2021 a 2025
 supersociedades_sujetos_obligados.csv | 161,771 filas x 9 columnas | FECHA DE CORTE: 12/31/2021 a 12/31/2025
 

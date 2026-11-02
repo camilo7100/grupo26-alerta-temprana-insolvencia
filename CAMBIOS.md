@@ -2,6 +2,13 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-01: verificación de que los datos se reconstruyen desde cero (Camilo)
+- **Qué:** se corrieron los 4 comandos del instructivo en una carpeta vacía (17 minutos, 37 archivos, 146 MB).
+  - El panel y la validación de origen móvil salieron idénticos a los originales: 1.531 eventos y AUC promedio de 0,83.
+  - Se actualizó `datos/procesados/microanalisis_resultados.txt`; su inventario ya lista solo las fuentes de la opción A.
+- **Por qué:** los datos no se suben al repositorio, así que el instructivo tiene que bastar para reconstruirlos.
+- **Dónde:** `datos/LEEME_DATOS.md` (sección 1) y `datos/procesados/microanalisis_resultados.txt`.
+
 ## 2026-11-01: corrige el aviso automático de cambios (Camilo)
 - **Qué:** el aviso ahora consulta a la API los archivos de cada commit.
 - **Por qué:** el evento de push no siempre trae esa lista y el primer aviso falló (`c.added is not iterable`).

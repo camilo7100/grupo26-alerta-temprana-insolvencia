@@ -1,0 +1,53 @@
+# Avisa al equipo de cada push: comenta en el issue fijado "Avisos de cambios" con los commits y archivos tocados,
+# y menciona a los demás integrantes para que les llegue la notificación (y el correo, si lo tienen activo).
+name: Avisar cambios al equipo
+
+on:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const equipo = ['camilo7100', 'dianag95', 'PaLoAg', 'mcarob'];
+            const autor = context.actor;
+            const commits = context.payload.commits || [];
+            if (commits.length === 0) return;
+
+            // Busca el issue de avisos (etiqueta "avisos"); si no existe, lo crea
+            const { owner, repo } = context.repo;
+            const abiertos = await github.rest.issues.listForRepo({ owner, repo, labels: 'avisos', state: 'open' });
+            let numero = abiertos.data.length ? abiertos.data[0].number : null;
+            if (!numero) {
+              const nuevo = await github.rest.issues.create({ owner, repo, title: 'Avisos de cambios', labels: ['avisos'],
+                body: 'Aquí se publica un comentario automático por cada push a main.' });
+              numero = nuevo.data.number;
+            }
+
+            // Arma el resumen: título de cada commit con enlace y los archivos tocados
+            const lineas = commits.map(c => `- [${c.id.slice(0, 7)}](${c.url}) ${c.message.split('\n')[0]}`);
+            const archivos = new Set();
+            for (const c of commits) for (const f of [...c.added, ...c.modified, ...c.removed]) archivos.add(f);
+            const lista = [...archivos].slice(0, 40).map(f => `\`${f}\``).join(', ');
+            const otros = equipo.filter(u => u.toLowerCase() !== autor.toLowerCase()).map(u => '@' + u).join(' ');
+
+            const cuerpo = [
+              `**${autor}** subió ${commits.length} cambio(s) a \`main\`:`,
+              '',
+              ...lineas,
+              '',
+              `Archivos: ${lista}${archivos.size > 40 ? ' …' : ''}`,
+              '',
+              `Para actualizar su copia: \`git pull\`. Detalle en \`CAMBIOS.md\`.`,
+              '',
+              otros,
+            ].join('\n');
+            await github.rest.issues.createComment({ owner, repo, issue_number: numero, body: cuerpo });

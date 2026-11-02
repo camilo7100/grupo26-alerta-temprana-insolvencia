@@ -1,0 +1,22 @@
+# Los datos no se suben: se descargan con los scripts (instructivo en datos/LEEME_DATOS.md)
+datos/crudos/
+datos/procesados/*
+!datos/procesados/microanalisis_resultados.txt
+
+# Editables de las entregas: se trabajan en Drive
+*.docx
+*.doc
+*.xlsx
+*.xls
+*.pptx
+~$*
+
+# Archivos temporales y de entorno
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+Thumbs.db
+desktop.ini

@@ -2,6 +2,15 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-08: calificaciones de la Guía 3 y del video, y PDF entregado (Camilo)
+- **Qué:** la Guía 3 sacó 95 % y el video de avance 91,25 %. Su retroalimentación quedó en
+  `docs/retroalimentacion/guia3_calificacion_95.md` y `docs/retroalimentacion/video_avance_calificacion_91.md`, y el PDF
+  entregado en `entregas/guia3/Guia3_Grupo26_RBS_AMEF_Entrega.pdf` (versión de la cadena de valor inmobiliaria).
+- **Por qué:** son insumos directos para la Guía 4 y el anteproyecto. Puntos clave: presentar la ampliación como cambio de
+  alcance, separar lo que cabe en el curso de lo posterior, corregir la detección de 1.2.3 y 1.2.4, y en el video final
+  mejorar los apoyos visuales (esquema problema-datos-técnicas-métricas) y no mencionar las guías.
+- **Dónde:** `docs/retroalimentacion/`, `entregas/guia3/`, `docs/curso_y_entregas.md` y `README.md`.
+
 ## 2026-11-01: Guía 3 ajustada al alcance del video, cadena de valor inmobiliaria (Camilo)
 - **Qué:** `datos/scripts/micro_cadena_inmobiliaria.py` y sus resultados en `datos/procesados/micro_cadena_resultados.txt`.
   - **Cadena:** núcleo de constructoras e inmobiliarias (CIIU 41-43 y 68) más proveedores de la obra (canteras, minerales

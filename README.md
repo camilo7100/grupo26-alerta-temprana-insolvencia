@@ -3,8 +3,8 @@
 Anteproyecto del curso *Gerencia de Proyectos de Analytics* (Maestría en Inteligencia Analítica de Datos, Universidad
 de los Andes). Este archivo es **el centro**: dice cómo está todo hoy. Se corrige en su sitio cada vez que algo cambia.
 
-**Estado al 1 de noviembre de 2026:** el equipo aprobó la **opción A**. Guías 1 (90 %) y 2 (94 %) calificadas. La Guía 3
-(RBS y AMEF) y el video de avance vencen hoy a las 23:59 y se trabajan en Drive.
+**Estado al 8 de noviembre de 2026:** el equipo aprobó la **opción A**. Calificadas: Guía 1 (90 %), Guía 2 (94 %), Guía 3
+(95 %) y video de avance (91,25 %). Sigue la Guía 4 (preprocesamiento de datos), que vence el 15 de noviembre.
 
 ## El proyecto en un párrafo
 Un banco pierde dinero cuando una empresa a la que le prestó entra en insolvencia y la detecta tarde. Proponemos una
@@ -49,8 +49,8 @@ vivienda de la Guía 2 ni datos de personas.
 |---|---|---|---|---|
 | 1 | Carta del proyecto y problema de negocio | 18 oct | 90 % | `entregas/guia1/` |
 | 2 | Planteamiento del problema de analytics | 25 oct | 94 % | `entregas/guia2/` |
-| 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Entregada con el alcance del video (cadena de valor inmobiliaria, 26 riesgos); la versión de todas las industrias queda en `docs/riesgos.md` para la ampliación | `entregas/guia3/` cuando se suba el PDF |
-| Video | Avance del anteproyecto | 1 nov, 23:59 | En curso | — |
+| 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Entregada con el alcance del video (cadena de valor inmobiliaria, 26 riesgos); la versión de todas las industrias queda en `docs/riesgos.md` para la ampliación | `entregas/guia3/` · **95 %** |
+| Video | Avance del anteproyecto | 1 nov, 23:59 | Entregado · **91,25 %** | `docs/retroalimentacion/video_avance_calificacion_91.md` |
 | 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Por empezar | — |
 | Anteproyecto | Documento final | 25 nov (miércoles de la semana 8) | Por empezar | — |
 

@@ -45,6 +45,8 @@ Las guías posteriores se agregan aquí cuando Coursera las desbloquee.
 - **Parte II, limpieza:** técnicas de limpieza y entendimiento de los datos aplicadas al problema.
 - **Extensión:** máximo 10 páginas.
 - **Insumo:** `docs/proyecto.md`, sección 9, y `datos/LEEME_DATOS.md`.
+- **Materia prima (15 nov):** `docs/guia4/LEEME_GUIA4.md` dice de dónde sale cada parte del informe (tablas de calidad y
+  limpieza de Diana en Drive; tablas `t01`–`t12` y figuras `f01`–`f05` del cuaderno de entendimiento).
 
 ## Retroalimentación recibida (texto completo en `retroalimentacion/`)
 **Guía 1 (90 %):**

@@ -3,8 +3,10 @@
 Anteproyecto del curso *Gerencia de Proyectos de Analytics* (Maestría en Inteligencia Analítica de Datos, Universidad
 de los Andes). Este archivo es **el centro**: dice cómo está todo hoy. Se corrige en su sitio cada vez que algo cambia.
 
-**Estado al 8 de noviembre de 2026:** el equipo aprobó la **opción A**. Calificadas: Guía 1 (90 %), Guía 2 (94 %), Guía 3
-(95 %) y video de avance (91,25 %). Sigue la Guía 4 (preprocesamiento de datos), que vence el 15 de noviembre.
+**Estado al 15 de noviembre de 2026:** calificadas la Guía 1 (90 %), la Guía 2 (94 %), la Guía 3 (95 %) y el video de avance
+(91,25 %). La Guía 4 (vence hoy) tiene toda su materia prima lista: ver `docs/guia4/LEEME_GUIA4.md`. El alcance entregado en el
+video y en la Guía 3, y el que usa la Guía 4, es la **cadena de valor inmobiliaria** (constructoras e inmobiliarias más proveedores
+de la obra); todas las industrias quedan como apoyo para entrenar y como posible cambio de alcance.
 
 ## El proyecto en un párrafo
 Un banco pierde dinero cuando una empresa a la que le prestó entra en insolvencia y la detecta tarde. Proponemos una
@@ -51,7 +53,7 @@ vivienda de la Guía 2 ni datos de personas.
 | 2 | Planteamiento del problema de analytics | 25 oct | 94 % | `entregas/guia2/` |
 | 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Entregada con el alcance del video (cadena de valor inmobiliaria, 26 riesgos); la versión de todas las industrias queda en `docs/riesgos.md` para la ampliación | `entregas/guia3/` · **95 %** |
 | Video | Avance del anteproyecto | 1 nov, 23:59 | Entregado · **91,25 %** | `docs/retroalimentacion/video_avance_calificacion_91.md` |
-| 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Por empezar | — |
+| 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Materia prima lista (Partes I y II de Diana, Parte III y conclusiones); falta redactar el informe | `docs/guia4/`; cuadernos en `datos/scripts/` |
 | Anteproyecto | Documento final | 25 nov (miércoles de la semana 8) | Por empezar | — |
 
 ## Cómo colaboramos

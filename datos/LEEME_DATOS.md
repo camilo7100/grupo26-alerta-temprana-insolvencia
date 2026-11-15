@@ -161,4 +161,7 @@ año previo):
 | `micro_eventos_todas_industrias.py` | Cuenta empresas que reportan y eventos por año y macrosector |
 | `micro_secop_cobertura.py` | Mide la cobertura y la señal de SECOP II sobre el panel |
 | `micro_etiqueta_fecha_admision.py` | Mide el sesgo de supervivencia entre cortes y compara la etiqueta original con la de fecha de admisión |
+| `descargar_cortes_insolvencia.py` | Baja **todos** los cortes publicados de la base de insolvencia (44 al 15 de noviembre de 2026) a `crudos/bases_insolvencia/`, leyendo los enlaces de la página de informes. Usa curl; desde Colab el sitio bloquea la descarga |
+| `guia4_calidad_limpieza.ipynb` | Guía 4, Partes I (calidad) y II (limpieza), de Diana |
+| `guia4_entendimiento.ipynb` | Guía 4, Parte III (entendimiento) y conclusiones. Reconstruye el panel limpio con los 41 cortes de la Parte II: 60.266 empresa-año, 11.568 empresas y 396 eventos; AUC de 0,83 con origen móvil 2020-2024. Deja tablas y figuras en `docs/guia4/` |
 | `micro_cadena_inmobiliaria.py` | Cifras de la cadena de valor inmobiliaria (núcleo CIIU 41-43 y 68 más proveedores de la obra): procesos, cruce con NIIF, supervivencia, etiqueta y origen móvil. Resultados esperados: núcleo 789 procesos 2017-2026, proveedores 328; panel con 458 eventos; AUC 0,80 (etiqueta original) y 0,83 (fecha de admisión) |

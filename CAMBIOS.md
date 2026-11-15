@@ -2,6 +2,20 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-15: Guía 4, Parte III (entendimiento) y conclusiones (Camilo)
+- **Qué:**
+  - `datos/scripts/guia4_entendimiento.ipynb`, ejecutado con resultados: reconstruye el panel limpio con los mismos pasos de la
+    Parte II de Diana (60.266 empresa-año, 11.568 empresas y 396 eventos, frente a 60.263, 11.565 y 395 en su tabla) y hace la
+    Parte III: estadísticas, segmentación por subsector y tamaño, k-medias, variables importantes, PCA y validación con origen móvil.
+  - Resultados clave: el perfil endeudado concentra el 79 % de los eventos; variables más fuertes: apalancamiento, ROA, deuda
+    financiera y efectivo (AUC 0,70-0,74); AUC 0,83 y 49,4 % de los eventos en el 10 % más riesgoso.
+  - Tablas `docs/guia4/tablas/t01`–`t12` (CSV) y figuras `docs/guia4/figuras/f01`–`f05` para el informe.
+  - `docs/guia4/LEEME_GUIA4.md`: qué insumo va en cada parte del informe y las cifras clave.
+  - `datos/scripts/descargar_cortes_insolvencia.py`: baja los 44 cortes publicados (Colab no puede: el sitio lo bloquea).
+- **Por qué:** la Guía 4 vence hoy; el cuaderno de Diana tenía la Parte III vacía y en GitHub le faltaba la celda que une los
+  cortes (`insolvencia_all`). Sus Partes I y II, con tablas, están en su Colab y en Drive y todavía no se han subido aquí.
+- **Dónde:** archivos citados, `README.md`, `datos/LEEME_DATOS.md` y `docs/curso_y_entregas.md`. No se modificó el cuaderno de Diana.
+
 ## 2026-11-08: calificaciones de la Guía 3 y del video, y PDF entregado (Camilo)
 - **Qué:** la Guía 3 sacó 95 % y el video de avance 91,25 %. Su retroalimentación quedó en
   `docs/retroalimentacion/guia3_calificacion_95.md` y `docs/retroalimentacion/video_avance_calificacion_91.md`, y el PDF

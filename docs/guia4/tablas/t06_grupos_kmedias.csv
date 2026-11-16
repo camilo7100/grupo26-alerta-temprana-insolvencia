@@ -1,1 +1,5 @@
-﻿
+﻿grupo_km,Apalancamiento (pasivo/activo),Liquidez corriente,Efectivo/activo,Ganancias acumuladas/activo,Deuda financiera/activo,Tamaño (log activos),ROA,Margen operativo,Cobertura de intereses,empresa_anio,eventos,tasa_%
+3,0.776,1.483,0.014,0.042,0.174,16.475,0.004,0.078,3.053,20699,311,1.5
+2,0.25,2.828,0.021,0.39,0.0,16.096,0.02,0.121,3.053,33566,82,0.24
+0,0.304,8.711,0.349,0.319,0.0,15.74,0.031,0.1,3.053,5268,3,0.06
+1,0.176,3.783,0.025,0.48,0.0,16.66,0.065,0.6,2995.929,733,0,0.0

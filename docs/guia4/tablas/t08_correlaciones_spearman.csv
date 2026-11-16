@@ -1,1 +1,10 @@
-﻿
+﻿,Apalancamiento (pasivo/activo),Liquidez corriente,Efectivo/activo,Ganancias acumuladas/activo,Deuda financiera/activo,Tamaño (log activos),ROA,Margen operativo,Cobertura de intereses
+Apalancamiento (pasivo/activo),1.0,-0.35,-0.06,-0.52,0.39,0.07,-0.14,-0.21,-0.18
+Liquidez corriente,-0.35,1.0,0.2,0.2,-0.2,-0.06,0.09,0.04,0.09
+Efectivo/activo,-0.06,0.2,1.0,0.16,-0.02,-0.07,0.31,0.01,0.15
+Ganancias acumuladas/activo,-0.52,0.2,0.16,1.0,-0.13,-0.01,0.37,0.22,0.25
+Deuda financiera/activo,0.39,-0.2,-0.02,-0.13,1.0,0.22,0.04,-0.08,-0.15
+Tamaño (log activos),0.07,-0.06,-0.07,-0.01,0.22,1.0,0.05,0.12,-0.02
+ROA,-0.14,0.09,0.31,0.37,0.04,0.05,1.0,0.49,0.54
+Margen operativo,-0.21,0.04,0.01,0.22,-0.08,0.12,0.49,1.0,0.42
+Cobertura de intereses,-0.18,0.09,0.15,0.25,-0.15,-0.02,0.54,0.42,1.0

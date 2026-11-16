@@ -1,1 +1,12 @@
-﻿
+﻿variable,AUC,dirección
+Apalancamiento (pasivo/activo),0.743,más alto = más riesgo
+ROA,0.727,más bajo = más riesgo
+Deuda financiera/activo,0.726,más alto = más riesgo
+Efectivo/activo,0.701,más bajo = más riesgo
+Ganancias acumuladas/activo,0.692,más bajo = más riesgo
+Margen operativo,0.675,más bajo = más riesgo
+Cobertura de intereses,0.666,más bajo = más riesgo
+Liquidez corriente,0.607,más bajo = más riesgo
+Tamaño (log activos),0.589,más alto = más riesgo
+Sin costos financieros,0.522,más bajo = más riesgo
+Sin ventas (margen faltante),0.51,más alto = más riesgo

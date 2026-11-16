@@ -1,1 +1,12 @@
-﻿
+﻿,coef_logistica_estandarizado,caida_AUC_al_permutar
+Apalancamiento (pasivo/activo),0.496,0.0826
+Efectivo/activo,-1.505,0.0701
+Deuda financiera/activo,0.397,0.0408
+ROA,-0.329,0.0215
+Margen operativo,-0.045,0.01
+Liquidez corriente,-0.033,0.0073
+Ganancias acumuladas/activo,0.019,0.0044
+Tamaño (log activos),0.285,0.0032
+Sin ventas (margen faltante),0.012,0.0005
+Cobertura de intereses,-0.113,0.0002
+Sin costos financieros,-0.064,0.0

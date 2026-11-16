@@ -1,1 +1,10 @@
-﻿
+﻿Técnica,¿Se aplica?,Dónde,Justificación
+1. Filtración,Sí,Partes II y III,"Filtro de la cadena (CIIU), años 2018-2024 y activos > 0: deja el alcance del proyecto y elimina registros sin sentido financiero"
+2. Imputación,Sí,Paso 8,"Mediana + indicador en margen y cobertura: el faltante significa ""sin ventas"" o ""sin deuda financiera"" y por sí mismo informa riesgo; no se usa imputación aleatoria porque inventaría valores"
+3. Reducción de dimensiones,"Evaluada, no se aplica",2.5,Las 9 razones tienen poca redundancia; los componentes no son interpretables ante un comité y el modelo debe explicar cada alerta
+4. Extracción de variables,Sí,Paso 1.5,"Se construyen 9 razones financieras (apalancamiento, liquidez, rentabilidad, tamaño, cobertura) desde cuentas en formato largo"
+5. Estadísticas básicas,Sí,2.1,"Prevalencia anual, perfiles de empresas con y sin evento y prueba de Mann-Whitney"
+6. Adición de información,Sí,Pasos 1.1-1.4,"Etiqueta desde 41 cortes de insolvencia, fecha de auto de admisión y sector desde la carátula"
+7. Segmentación,Sí,2.2,Tasas por subsector y por quintil de tamaño: muestran dónde se concentra el riesgo
+8. Variables más importantes,Sí,2.4,"AUC univariado, coeficientes estandarizados y permutación en un modelo de árboles"
+9. Clasificación o agrupación,Sí,2.3 y 2.6,K-medias para perfiles financieros y regresión logística evaluada con origen móvil

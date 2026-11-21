@@ -2,6 +2,15 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-21: calificación de la Guía 4 y calendario final (Camilo)
+- **Qué:** la Guía 4 sacó 100 % (90/90). Su retroalimentación quedó en `docs/retroalimentacion/guia4_calificacion_100.md`.
+  Se agregó al calendario el video final (26 nov) y la coevaluación final (29 nov), y se anotó que la Guía 5 va dentro del
+  anteproyecto.
+- **Por qué:** los cuatro comentarios de la evaluadora hay que corregirlos en el anteproyecto (25 nov). El más importante:
+  los percentiles de recorte y las medianas se calculan sobre todo el panel, lo que es fuga de información en la validación
+  de origen móvil; hay que recalcularlos por ventana y actualizar las cifras del modelo.
+- **Dónde:** `docs/retroalimentacion/guia4_calificacion_100.md`, `docs/curso_y_entregas.md` y `README.md`.
+
 ## 2026-11-15: Guía 4, Parte III (entendimiento) y conclusiones (Camilo)
 - **Qué:**
   - `datos/scripts/guia4_entendimiento.ipynb`, ejecutado con resultados: reconstruye el panel limpio con los mismos pasos de la

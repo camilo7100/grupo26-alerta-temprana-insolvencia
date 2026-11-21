@@ -11,11 +11,14 @@ las rúbricas y los formatos están en Coursera; aquí va lo necesario para trab
 | Guía 2: planteamiento del problema de analytics | 25 oct, 23:59 | **94 %** |
 | Guía 3: RBS y AMEF | 1 nov, 23:59 | **95 %** |
 | Video de avance del anteproyecto | 1 nov, 23:59 | **91,25 %** |
-| Coevaluación (individual) | 8 nov, 23:59 | — |
-| Guía 4: preprocesamiento de datos (máx. 10 páginas) | 15 nov, 23:59 | — |
-| Anteproyecto (documento final) | 25 nov (miércoles de la semana 8) | — |
+| Coevaluación (individual) | 8 nov, 23:59 | 100 % |
+| Guía 4: preprocesamiento de datos (máx. 10 páginas) | 15 nov, 23:59 | **100 %** |
+| Anteproyecto (documento final, 40 % del proyecto; incluye el contenido de la Guía 5) | 25 nov, 23:59 | — |
+| Video final del anteproyecto | 26 nov, 23:59 | — |
+| Coevaluación final (individual) | 29 nov, 23:59 | — |
 
-Las guías posteriores se agregan aquí cuando Coursera las desbloquee.
+La Guía 5 (cierre y monitoreo) no se entrega aparte: su contenido va dentro del anteproyecto. Los cuestionarios son
+individuales y no se registran aquí.
 
 ## Guía 3: RBS y AMEF
 - **Entregable:** PDF con la RBS y la AMEF del proyecto (formato del curso: `Guia-3-Formatos.xlsx`, en la sección Recursos).
@@ -72,6 +75,13 @@ Las guías posteriores se agregan aquí cuando Coursera las desbloquee.
 **Video de avance (91,25 %: estructura 10/10, información 35/35, apoyos visuales 14/20, calidad 9/10, duración 5/5):**
 esquema que conecte problema, datos, técnicas y métricas; íconos y gráficas en la sección de datos; sin referencias a las
 guías; audio nivelado; profundizar el entendimiento de los datos en la Guía 4.
+
+**Guía 4 (100 %: calidad 10/10, limpieza 45/45, entendimiento 35/35):**
+1. separar claridad y formato en la Tabla 1, cada una con su evaluación y conclusión;
+2. dejar una sola cifra de valores recortados por cola (el informe dice 603 y 636);
+3. calcular los percentiles de recorte y las medianas de imputación solo con los años de entrenamiento de cada ventana del
+   origen móvil y aplicarlos a los de prueba (hoy se calculan sobre todo el panel: fuga de información);
+4. incluir en los anexos las tablas de calidad y de limpieza del cuaderno.
 
 Guía 2: para llegar a "Sobresaliente" faltó explicar de forma completa cómo los resultados apoyan la pregunta de negocio y
 describir los recursos con detalle.

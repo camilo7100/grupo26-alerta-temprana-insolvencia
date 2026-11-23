@@ -1,0 +1,6 @@
+﻿anio_prueba,anio_evento,eventos,tasa_evento_%,eventos_entrenamiento,apalancamiento_mediano_eventos,roa_mediano_eventos,eventos_con_fecha_admision_%,eventos_proveedores_%,PSI_puntaje_vs_entrenamiento
+2020,2021,41,0.429,125,0.622,-0.011,85.366,24.39,0.02
+2021,2022,44,0.473,166,0.734,-0.005,84.091,18.182,0.017
+2022,2023,58,0.609,210,0.76,-0.005,96.552,20.69,0.013
+2023,2024,64,0.675,268,0.752,-0.032,95.312,18.75,0.006
+2024,2025,64,0.744,332,0.697,0.002,100.0,23.438,0.005

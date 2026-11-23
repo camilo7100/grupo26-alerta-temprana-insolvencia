@@ -23,8 +23,10 @@ Actualizado el 1 de noviembre de 2026 (incluye el hallazgo de la fecha de admisi
   - tamaño;
   - ROA, margen operativo y cobertura de intereses;
   - más indicadores de dato faltante.
-- **Modelo base:** regresión logística regularizada en tiempo discreto (Shumway, 2001). Retadores: árboles potenciados.
-  Línea base: reglas tipo Altman y apalancamiento.
+- **Modelos preseleccionados (23 nov 2026, retroprueba sin fuga):** candidato principal, árboles potenciados con SHAP (único
+  que cumple las tres metas; falta recalibrarlo); alternativa explicable, logística regularizada en tiempo discreto
+  (Shumway, 2001). Líneas base: Z″ de Altman, O-score de Ohlson y regla de apalancamiento. Si la recalibración de los árboles
+  no deja la pendiente entre 0,8 y 1,2, la logística pasa a ser el principal. Detalle: `docs/anteproyecto/anteproyecto_borrador.md`, secciones 6 y 7.
 - **Validación:** origen móvil. Se entrena con todos los años anteriores y se prueba en cada año de 2020 a 2024.
 - **Producto:** lista de vigilancia anual con puntaje, nivel de alerta y explicación de las razones que más pesan.
 - **Arquitectura en dos capas:**
@@ -55,8 +57,9 @@ Actualizado el 1 de noviembre de 2026 (incluye el hallazgo de la fecha de admisi
   - eventos capturados al revisar el 10 %;
   - Brier y pendiente de calibración;
   - PSI (estabilidad).
-- **Meta de M1:** se fija con origen móvil completo (comentario 4 de la Guía 2). Referencia actual: 48 % de eventos y 54 %
-  de deuda en riesgo en el 10 % revisado (regla simple: 50 % de deuda).
+- **Meta de M1:** fijada con origen móvil completo en la cadena (comentario 4 de la Guía 2): 10 puntos o más sobre la regla
+  de apalancamiento (67 %, mediana anual 2020-2024) y 20 sobre el Z″ de Altman (49 %). Candidato: 83 %. Se usa la mediana
+  porque la deuda de un año puede depender de una sola empresa.
 - **Del proyecto:** hitos, horas, alcance y calidad de datos.
 
 ## 5. Resultados de viabilidad (comentario 1 de la Guía 2)

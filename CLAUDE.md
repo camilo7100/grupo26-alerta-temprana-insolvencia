@@ -2,7 +2,9 @@
 
 Anteproyecto del curso *Gerencia de Proyectos de Analytics* (MIAD, Universidad de los Andes, oct-nov de 2026).
 Equipo de 4. Opción aprobada el 1 de noviembre de 2026: **opción A**, un sistema de alerta temprana de insolvencia para la
-cartera comercial de un banco, con datos públicos de **todas las industrias** (Supersociedades).
+cartera comercial de un banco, con datos públicos de Supersociedades. **Alcance vigente: la cadena de valor inmobiliaria**
+(constructoras e inmobiliarias más proveedores de la obra); todas las industrias es un cambio de alcance propuesto, no aprobado.
+**Ahora:** el anteproyecto (25 nov); reparto y estado en `docs/anteproyecto/REPARTO.md`.
 
 ## Qué leer primero (en este orden)
 1. `README.md`: el centro. Cómo está todo hoy (decisión, resultados, entregas, datos, cómo colaborar).
@@ -40,3 +42,7 @@ Desde `datos/`, con Python 3 (pandas, pyarrow, scikit-learn, requests, openpyxl)
   admisión (corte de octubre de 2026 en adelante).
 - Solo el 49 % de los procesos de insolvencia cruza por NIT con los NIIF.
 - La meta de la Guía 2 (77 % de deuda en riesgo) salió de 60 eventos y no se sostiene con origen móvil (54 % frente a 50 %).
+- La deuda en riesgo de un año puede depender de una sola empresa (en 2020, una obra civil tiene el 92 %): M1 se resume con la
+  mediana anual y el beneficio se calcula incremental frente a la regla de apalancamiento, sin 2020.
+- Los modelos con pesos balanceados ordenan bien pero no dan probabilidades reales: recalibrar (Platt o isotónica) antes de
+  usarlas en la pérdida esperada.

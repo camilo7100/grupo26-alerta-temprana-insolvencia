@@ -2,6 +2,28 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-23: anteproyecto, evaluación sin fuga y borrador integrado con reparto (Camilo)
+- **Qué:**
+  - `datos/scripts/anteproyecto_evaluacion.py`: retroprueba de origen móvil 2020-2024 **sin fuga** (recortes p1-p99 y
+    medianas solo con los años de entrenamiento de cada ventana); árboles potenciados frente a logística; Z″ de Altman y
+    O-score de Ohlson como líneas base; calibración (Platt); punto de operación (tamaño de la lista frente a alertas por
+    evento); diagnóstico de 2020 y 2024; límites de una carta de control p; M1 por año; estudio financiero (VPN, TIR,
+    beneficio/costo, sensibilidad a la adopción). Tablas `docs/anteproyecto/tablas/a01`–`a10` y figuras `a01`–`a04`.
+  - Resultados: la fuga no cambiaba nada material (AUC ±0,0008). Árboles: AUC 0,857, 56,5 % de las insolvencias en el 10 %,
+    30,4 alertas por evento (cumple las tres metas; falta recalibrar, pendiente 0,52). Logística: 0,832, 49,1 %, 35,0
+    (bien calibrada). Altman y Ohlson: AUC 0,72-0,73. VPN base de 4.711 millones a 5 años; equilibrio con 14 % de adopción.
+  - `docs/anteproyecto/anteproyecto_borrador.md`: documento integrado con la estructura que pidió la profesora el 16 de
+    noviembre. Escritas las secciones 2, 3, 6 a 9 y 11 y los anexos C a F; las de Diana, Miguel y Pablo tienen un recuadro
+    "Por completar" con la rúbrica, la retroalimentación que deben aplicar y de dónde sale cada cifra.
+  - `docs/anteproyecto/REPARTO.md`: reparto según los roles de la carta, fechas internas y cifras únicas (incluye las 603
+    observaciones recortadas por cola, que reemplazan el 636 de la Guía 4).
+  - `CLAUDE.md` ya no dice "todas las industrias": el alcance vigente es la cadena; todas las industrias es un cambio propuesto.
+- **Por qué:** el anteproyecto vence el 25 de noviembre y vale 40 % del curso; la Guía 5 (28 de 100 puntos) pide enfoque,
+  métodos, ejecución con métricas, monitoreo y control, cierre, cronograma ajustado y beneficios revisados, y la Guía 4 pidió
+  quitar la fuga de la limpieza. M1 se resume con la mediana anual porque en 2020 una sola obra civil tiene el 92 % de la deuda.
+- **Dónde:** archivos citados, `README.md` y `docs/proyecto.md`. El Word del borrador (generado con pandoc desde el markdown)
+  va a Drive, no al repositorio.
+
 ## 2026-11-21: calificación de la Guía 4 y calendario final (Camilo)
 - **Qué:** la Guía 4 sacó 100 % (90/90). Su retroalimentación quedó en `docs/retroalimentacion/guia4_calificacion_100.md`.
   Se agregó al calendario el video final (26 nov) y la coevaluación final (29 nov), y se anotó que la Guía 5 va dentro del

@@ -1,0 +1,7 @@
+﻿modelo,AUC,AUC_PR,captura_10%,alertas_por_evento,deuda_en_riesgo_anticipada_mediana,IC95_AUC,IC95_captura
+Logística (propuesto),0.832,0.054,0.491,34.955,0.894,0.809-0.854,43.4-55.1 %
+Árboles potenciados (retador),0.857,0.068,0.565,30.386,0.831,0.836-0.877,51.0-62.8 %
+O-score de Ohlson (línea base),0.731,0.016,0.277,61.987,0.095,,
+Z'' de Altman (línea base),0.723,0.023,0.31,55.345,0.488,,
+Regla de apalancamiento (línea base),0.76,0.029,0.31,55.345,0.673,,
+Logística con fuga (Guía 4),0.832,0.056,0.491,34.955,0.894,,

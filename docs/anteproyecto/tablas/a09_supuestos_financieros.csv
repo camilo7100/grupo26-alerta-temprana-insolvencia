@@ -1,0 +1,12 @@
+﻿,valor
+participacion_banco,0.12
+pdi,0.45
+fraccion_mitigable,0.2
+adopcion,0.75
+horas_por_revision,6.0
+costo_hora,60000.0
+costo_falsa_alarma,5000000.0
+inversion_inicial,380000000.0
+costo_anual_operacion,150000000.0
+tasa_descuento,0.13
+anios,5.0

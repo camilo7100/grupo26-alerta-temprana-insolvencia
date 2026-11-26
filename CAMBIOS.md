@@ -2,6 +2,19 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-25 (noche): presentación y guion del video final (Camilo)
+- **Qué:** `entregas/anteproyecto/Presentacion_final_Grupo26.pptx` (la de Diana, con su estilo): sin jerga técnica (el AUC se
+  cambió por la deuda anticipada, 83 % frente a 67 %; "sin fuga" por "como en la realidad"; SHAP por "explican cada alerta"),
+  396 eventos en lugar de 395 (la cifra del panel del modelo, igual que en la diapositiva 7) y una diapositiva nueva de cierre
+  (entregables, presupuesto, riesgos y conclusión) hecha con formas de la misma presentación. Las notas del orador tienen el
+  guion por Persona 1 a 4, sin nombres. `Guion_video_final_Grupo26.md` y `.docx`: roles, cómo cumple cada criterio, cómo grabar
+  y el diálogo por diapositiva con tiempos (647 palabras, unos 4:40 a 145 palabras por minuto).
+- **Por qué:** la profesora pidió una historia de consultores para un ejecutivo con contexto, pregunta, hallazgos de los datos,
+  qué se hará, cronograma, presupuesto, plan de trabajo, entregables y roles, sin métricas técnicas (sesión del 16 de
+  noviembre); la evaluadora del video de avance pidió un esquema problema-datos-técnica-métrica, íconos y gráficas en los datos,
+  no nombrar las guías y audio parejo; duración de 5 minutos ± 5 segundos.
+- **Dónde:** este commit; README actualizado. Script de edición en el PC (no se sube).
+
 ## 2026-11-25, 22:11: anteproyecto enviado en Coursera (equipo)
 - **Qué:** se envió `entregas/anteproyecto/Anteproyecto_Grupo26_final.pdf`; se descargó el archivo cargado en Coursera y su
   huella SHA-256 coincide con la del repositorio (aa212026…). Estado: a la espera de calificación.

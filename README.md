@@ -64,7 +64,7 @@ vivienda de la Guía 2 ni datos de personas.
 | Video | Avance del anteproyecto | 1 nov, 23:59 | Entregado · **91,25 %** | `docs/retroalimentacion/video_avance_calificacion_91.md` |
 | 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Entregada · **100 %** | `docs/guia4/`; cuadernos en `datos/scripts/`; `docs/retroalimentacion/guia4_calificacion_100.md` |
 | Anteproyecto | Documento final (incluye la Guía 5: cierre y monitoreo) | 25 nov, 23:59 | Enviado el 25 nov a las 22:11; pendiente de calificación (PDF de 28 páginas, cuerpo de 20) | `entregas/anteproyecto/` |
-| Video final | Presentación del anteproyecto | 26 nov, 23:59 | Por empezar | — |
+| Video final | Presentación del anteproyecto | 26 nov, 23:59 | Presentación y guion listos; falta grabar | `entregas/anteproyecto/` (presentación y guion) |
 | Coevaluación final | Individual | 29 nov, 23:59 | Por hacer | — |
 
 ## Cómo colaboramos

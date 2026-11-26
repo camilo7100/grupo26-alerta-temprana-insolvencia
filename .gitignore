@@ -6,11 +6,8 @@ datos/procesados/*
 !datos/procesados/micro_cadena_resultados.txt
 
 # Editables de las entregas: se trabajan en Drive
-*.docx
-*.doc
 *.xlsx
 *.xls
-*.pptx
 ~$*
 # Archivos temporales y de entorno
 __pycache__/

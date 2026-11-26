@@ -2,6 +2,26 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-25: anteproyecto con las partes de las Guías 1 a 4 y toda la retroalimentación aplicada (Camilo)
+- **Qué:**
+  - `docs/anteproyecto/anteproyecto_borrador.md`: se escribieron la sección 1 (contexto con cifras públicas, necesidad,
+    pregunta de negocio, interesados, criterios de éxito y métricas de desempeño), las fuentes, objetivos del análisis y
+    limitantes de la sección 2, la sección 4 (calidad con claridad y formato separados, cascada de limpieza, recorte de 636
+    valores por cola, corrección de fuga, entendimiento justificado frente a los requerimientos), la sección 5 (RBS, riesgos
+    altos con acciones realizables y estado, detección de 1.2.3 y 1.2.4 corregida a 9, control de cambios, lo que se atiende
+    en esta etapa y lo posterior), el Anexo A (carta del proyecto ajustada, con nombres completos y la tutora), el Anexo B
+    (indicadores de calidad, tabla de extremos, técnicas de INFORMS) y el Anexo G (AMEF completa de 26 riesgos). Responsable
+    por fase en el cronograma de implementación y referencias APA de todo lo citado (Kano, Hillson, Chapman, IBM, James...).
+  - `docs/anteproyecto/RUBRICA.md`: la rúbrica oficial del anteproyecto (el PDF del curso es solo imágenes) transcrita, con la
+    sección que cumple cada criterio y dónde se aplicó cada comentario de los evaluadores.
+  - `datos/scripts/anteproyecto_rbs.py` y `docs/anteproyecto/figuras/a05_rbs.png`: RBS redibujada con la detección corregida.
+  - `docs/anteproyecto/REPARTO.md`: estado actualizado (solo faltan resumen, beneficios revisados y conclusiones) y la cifra
+    única de recorte corregida a 636 por cola (la de 603 era un error; sale de la tabla de extremos de Diana).
+- **Por qué:** el anteproyecto se califica con las rúbricas de las Guías 1 a 4 (72 de 100 puntos) además de la Guía 5, y el
+  equipo no alcanzó a escribir sus secciones. El Word sigue el formato de las entregas anteriores (Calibri 10, tablas con bordes
+  negros y encabezado gris claro, sin colores).
+- **Dónde:** archivos citados y `README.md`. El Word y el PDF del borrador quedan en la carpeta del curso (no en el repositorio).
+
 ## 2026-11-23: anteproyecto, evaluación sin fuga y borrador integrado con reparto (Camilo)
 - **Qué:**
   - `datos/scripts/anteproyecto_evaluacion.py`: retroprueba de origen móvil 2020-2024 **sin fuga** (recortes p1-p99 y

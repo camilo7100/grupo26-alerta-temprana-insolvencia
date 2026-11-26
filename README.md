@@ -4,8 +4,9 @@ Anteproyecto del curso *Gerencia de Proyectos de Analytics* (Maestría en Inteli
 de los Andes). Este archivo es **el centro**: dice cómo está todo hoy. Se corrige en su sitio cada vez que algo cambia.
 
 **Estado al 23 de noviembre de 2026:** calificadas la Guía 1 (90 %), la Guía 2 (94 %), la Guía 3 (95 %), el video de avance
-(91,25 %) y la Guía 4 (100 %). **Anteproyecto (25 nov) en curso:** borrador integrado y evaluación técnica y financiera listos;
-faltan las secciones de Diana, Miguel y Pablo (reparto en [`docs/anteproyecto/REPARTO.md`](docs/anteproyecto/REPARTO.md)).
+(91,25 %) y la Guía 4 (100 %). **Anteproyecto (25 nov) en curso:** documento escrito con las partes de las Guías 1 a 5 y la retroalimentación aplicada;
+faltan el resumen, los beneficios revisados y las conclusiones (estado en [`docs/anteproyecto/REPARTO.md`](docs/anteproyecto/REPARTO.md);
+rúbrica oficial transcrita y dónde se cumple cada criterio en [`docs/anteproyecto/RUBRICA.md`](docs/anteproyecto/RUBRICA.md)).
 Después: video final (26 nov) y coevaluación final (29 nov). El alcance entregado en el
 video y en la Guía 3, y el que usa la Guía 4, es la **cadena de valor inmobiliaria** (constructoras e inmobiliarias más proveedores
 de la obra); todas las industrias quedan como apoyo para entrenar y como posible cambio de alcance.
@@ -45,7 +46,7 @@ provisionar. Detalle completo en [`docs/proyecto.md`](docs/proyecto.md).
 | `docs/curso_y_entregas.md` | Qué pide cada guía, fechas, rúbricas, calificaciones y qué corregir |
 | `docs/aprendizajes_guia2.md` | Pruebas, fuentes verificadas, riesgos y literatura de la Guía 2 |
 | `docs/retroalimentacion/` | Retroalimentación completa de los evaluadores (Guías 1 a 4 y video de avance) |
-| `docs/anteproyecto/` | Borrador integrado del anteproyecto (markdown), reparto, tablas y figuras de la evaluación |
+| `docs/anteproyecto/` | Borrador del anteproyecto (markdown), rúbrica oficial transcrita con dónde se cumple cada criterio, estado, tablas y figuras |
 | `docs/decisiones/` | Registro histórico de decisiones (por ejemplo, las cinco opciones evaluadas el 1 de noviembre) |
 | `datos/` | Instructivo de descarga de todas las fuentes, scripts y resultados ([`datos/LEEME_DATOS.md`](datos/LEEME_DATOS.md)). Los archivos de datos **no se suben**: se bajan en unos minutos con 4 comandos |
 | `entregas/` | Solo entregas finales en PDF, por guía |
@@ -62,7 +63,7 @@ vivienda de la Guía 2 ni datos de personas.
 | 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Entregada con el alcance del video (cadena de valor inmobiliaria, 26 riesgos); la versión de todas las industrias queda en `docs/riesgos.md` para la ampliación | `entregas/guia3/` · **95 %** |
 | Video | Avance del anteproyecto | 1 nov, 23:59 | Entregado · **91,25 %** | `docs/retroalimentacion/video_avance_calificacion_91.md` |
 | 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Entregada · **100 %** | `docs/guia4/`; cuadernos en `datos/scripts/`; `docs/retroalimentacion/guia4_calificacion_100.md` |
-| Anteproyecto | Documento final (incluye la Guía 5: cierre y monitoreo) | 25 nov, 23:59 | Borrador integrado; faltan secciones de Diana, Miguel y Pablo | `docs/anteproyecto/` |
+| Anteproyecto | Documento final (incluye la Guía 5: cierre y monitoreo) | 25 nov, 23:59 | Escrito; faltan resumen, beneficios y conclusiones | `docs/anteproyecto/` |
 | Video final | Presentación del anteproyecto | 26 nov, 23:59 | Por empezar | — |
 | Coevaluación final | Individual | 29 nov, 23:59 | Por hacer | — |
 

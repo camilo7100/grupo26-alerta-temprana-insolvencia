@@ -16,24 +16,22 @@ Máximo **20 páginas sin contar referencias ni anexos**. La carta del proyecto 
 La instrucción de la profesora (sesión del 16 de noviembre): un solo documento que cuente las Guías 1 a 5 como una historia, con
 toda la retroalimentación aplicada, sin pegar las guías y sin nombrarlas ("Guía 1", "Guía 2"...) en el texto.
 
-## Reparto (sigue los roles de la carta del proyecto)
+## Estado al 25 de noviembre de 2026, 21:00
 
-| Quién | Rol en la carta | Secciones | Estado |
-|---|---|---|---|
-| **Camilo Ruiz** | Modelación analítica | 2. Problema de analytics · 3. Estado del arte · 6. Enfoque y preselección de modelos · 7. Ejecución y evaluación · 8. Monitoreo y control · 9. Cierre · 11. Cronograma · Anexos C, D y E · evaluación técnica y financiera (`datos/scripts/anteproyecto_evaluacion.py`) · integración | **Hecho** (borrador completo, falta la revisión del equipo) |
-| **Diana Marcela** | Líder del proyecto y problema de negocio | Portada · Resumen · 1. Introducción y problema de negocio · 12. Conclusiones · Anexo A (carta del proyecto ajustada) | Pendiente |
-| **Miguel Ángel** | Datos y viabilidad | 4. Datos: fuentes, calidad, preparación y entendimiento · Anexo B (con las tablas de calidad y limpieza que hizo Diana para la Guía 4) | Pendiente |
-| **Pablo** | Beneficios, criterios de éxito y contexto | 5. Riesgos · 10. Beneficios esperados revisados · formato final, PDF y envío | Pendiente |
+Camilo escribió el documento completo hasta las partes de las Guías 1 a 4 y la Guía 5, con toda la retroalimentación aplicada
+(qué criterio cumple cada sección y dónde se aplicó cada comentario: [`RUBRICA.md`](RUBRICA.md)).
 
-**Presupuesto de páginas** (el borrador ya ocupa unas 10 con las secciones de Camilo): portada y resumen 1; introducción 2;
-datos 3; riesgos 1,5; beneficios 0,75; conclusiones 0,5. Si nos pasamos de 20, se mueven tablas a los anexos (no cuentan).
+| Parte | Secciones | Estado |
+|---|---|---|
+| Guía 1 (20 puntos) | 1. Introducción y problema de negocio; Anexo A (carta ajustada); cronograma (11) | Hecho |
+| Guía 2 (18 puntos) | 2. Problema de analytics (requerimientos, fuentes, objetivos, recursos, limitantes); 3. Estado del arte | Hecho |
+| Guía 3 (10 puntos) | 5. Riesgos (RBS, riesgos altos con acciones realizables, control de cambios); Anexo G (AMEF completa) | Hecho |
+| Guía 4 (24 puntos) | 4. Datos (calidad con claridad y formato separados, limpieza, entendimiento); Anexo B (soportes) | Hecho |
+| Guía 5 (20 puntos) | 6. Enfoque, 7. Ejecución, 8. Monitoreo y control, 9. Cierre; Anexos C a F | Hecho |
+| Elementos generales y lo que falta (8 puntos) | Portada y resumen; 10. Beneficios revisados; 12. Conclusiones | **Pendiente** (recuadros grises) |
 
-**Dónde se escribe:** el Word `Anteproyecto_Grupo26_borrador.docx` en Drive (lo genera Camilo desde
-`anteproyecto_borrador.md`). Para no pisarse, cada uno escribe solo dentro de su sección y borra su recuadro gris al terminar.
-
-Cada sección pendiente tiene, dentro del borrador, un recuadro **"Por completar"** con lo que pide la rúbrica, la
-retroalimentación que hay que aplicar y de dónde sacar cada cifra. Se puede reasignar entre nosotros; lo importante es que
-cada sección tenga dueño.
+El Word se genera desde `anteproyecto_borrador.md` con el formato de las entregas anteriores (Calibri 10, tablas con bordes
+negros y encabezado gris claro, sin colores) y queda en la carpeta del curso, no en el repositorio.
 
 ## Fechas internas
 
@@ -52,5 +50,6 @@ Salen de `datos/scripts/anteproyecto_evaluacion.py` (tablas en `tablas/`, figura
   La Guía 4 reportó 60.263 / 11.565 / 395 (tabla de limpieza paso 10); la diferencia es de 3 filas y 1 evento entre los dos
   cuadernos. En el anteproyecto se usa la cifra reproducible del cuaderno de entendimiento y se dice en una nota.
 - Recorte de extremos: 1 % por cola en cada razón, **calculado solo con los años de entrenamiento de cada ventana**.
-  En el panel completo equivale a **603 valores por cola y por razón** (1 % de 60.266); la cifra 636 de la Guía 4 se elimina.
+  En la limpieza (paso 7, 63.557 filas) son **636 valores por cola en cada razón** (tabla de extremos de Diana); la cifra 603
+  de la Guía 4 era un error y se elimina.
 - Retroprueba 2020-2024 sin fuga: ver la sección 7 del borrador (tabla de comparación de modelos).

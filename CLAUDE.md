@@ -20,7 +20,7 @@ cartera comercial de un banco, con datos públicos de Supersociedades. **Alcance
 - **Sin fuga de información:** una variable solo vale si existía en la fecha de la alerta (fecha de radicación de los
   estados financieros, no `fecha_corte`).
 - **Aquí van contexto, código, instructivos y entregas finales en PDF.** No se suben archivos de datos (se bajan con
-  `datos/LEEME_DATOS.md`) ni Word o Excel editables (se trabajan en Drive).
+  `datos/LEEME_DATOS.md`) ni Excel editables. Desde el 25 nov el equipo guarda en `entregas/` el PDF final y su Word.
 - **Un centro, sin apilar:** lo vigente se corrige en `README.md` o `docs/proyecto.md`; lo histórico va a `docs/decisiones/`.
 - **Cada cambio en la misma tarea:** commit en español (título qué cambió; cuerpo por qué) + entrada en `CAMBIOS.md`
   (la más nueva arriba) + actualizar el centro si cambió el estado.

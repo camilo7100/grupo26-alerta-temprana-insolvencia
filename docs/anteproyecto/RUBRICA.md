@@ -34,7 +34,7 @@ noviembre de 2026.
 | Guía 5 | Ejecución (4) | Métodos acordes con el problema; qué métricas de la ejecución alimentan el monitoreo y control | Sección 7 (Tablas 13 y 14) |
 | Guía 5 | Monitoreo y control (4) | Sinergia con la ejecución; cómo se plantean y aplican las herramientas de control | Sección 8 (Tabla 15, Figura 4) |
 | Guía 5 | Cierre (4) | Entrenamiento, implementación, coherencia de los resultados con los requerimientos y satisfacción de los interesados | Sección 9 (Tabla 16) |
-| General | Estructura del documento (4) | Resumen e introducción que contextualizan; todas las secciones; todas las referencias en APA | **Pendiente: resumen.** Introducción y referencias hechas |
+| General | Estructura del documento (4) | Resumen e introducción que contextualizan; todas las secciones; todas las referencias en APA | Resumen (portada), introducción (sección 1, con la organización del documento) y 37 referencias en APA, todas citadas |
 | General | Desarrollo general (4) | Articulación entre secciones; mejoras según la retroalimentación de las Guías 1 a 4 | Todo el documento (ver tabla siguiente) |
 
 ## Retroalimentación recibida y dónde se aplicó
@@ -59,4 +59,4 @@ noviembre de 2026.
 | Datos: recorte y medianas solo con el entrenamiento de cada ventana | Secciones 4.2 y 7 |
 | Datos: tablas de calidad y limpieza en los anexos | Anexo B |
 
-Los números de tabla y figura corresponden al borrador del 25 de noviembre de 2026; si se mueven secciones, se actualizan aquí.
+Los números de tabla y figura corresponden al PDF final del 25 de noviembre de 2026 (`entregas/anteproyecto/`); si se mueven secciones, se actualizan aquí.

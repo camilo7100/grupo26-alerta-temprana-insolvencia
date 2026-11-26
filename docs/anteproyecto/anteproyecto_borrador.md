@@ -6,11 +6,21 @@ date: "Repositorio: https://github.com/camilo7100/grupo26-alerta-temprana-insolv
 lang: es
 ---
 
-> **Por completar: Diana Marcela (portada y resumen).** Portada con universidad, curso, título, integrantes con nombre
-> completo, tutor y fecha. Resumen de 150 a 200 palabras escrito al final: problema (pérdida por insolvencia detectada
-> tarde en la cartera de la cadena de valor inmobiliaria), solución (lista de vigilancia anual con datos públicos),
-> resultados de la retroprueba (sección 7), beneficio esperado (sección 10) y plan (sección 11). Sin nombrar las guías del
-> curso. Tabla de contenido automática.
+> **POR COMPLETAR. Resumen (máximo 200 palabras).** Problema: la pérdida por insolvencias detectadas tarde en la cartera de la
+> cadena de valor inmobiliaria. Solución: lista de vigilancia anual con datos públicos. Resultados de la retroprueba (sección 7):
+> el candidato captura el 56,5 % de las insolvencias con 30,4 alertas por insolvencia, frente al 31 % del proceso actual.
+> Valor (sección 9): VPN de 4.711 millones a cinco años, positivo desde 14 % de adopción. Plan: construcción en ocho semanas e
+> implementación con modo sombra y piloto (sección 11). Sin nombrar las guías del curso.
+
+**Índice de figuras**
+
+- Figura 1. Razones financieras del año t según si la empresa es admitida a insolvencia en t+1
+- Figura 2. RBS del proyecto, niveles 0 a 2, con el número de riesgos de nivel 3 y el RPN máximo de cada rama
+- Figura 3. Insolvencias capturadas frente a alertas revisadas por cada una, según el tamaño de la lista
+- Figura 4. Carta de control p de la captura en la retroprueba
+- Figura 5. Sensibilidad del VPN a la adopción y a la fracción de pérdida mitigable
+- Figura B1. Tasa de insolvencia por subsector y por quintil de tamaño
+- Figura C1. Desempeño por año de prueba de los modelos preseleccionados y de las líneas base
 
 # 1. Introducción y problema de negocio
 
@@ -140,7 +150,7 @@ eslabón tiene su indicador (Tabla 4):
    unas 110 de sus clientes): esa es la capacidad de revisión y el umbral de alerta.
 3. Cada nivel de alerta (alto: el 5 % superior de la lista; medio: el siguiente 5 %; bajo: el resto) dispara una
    **decisión concreta**: en el nivel alto, revisión extraordinaria, estados intermedios,
-   congelar cupos no usados, pedir garantías o covenants y evaluar el aumento significativo del riesgo (NIIF 9); en el medio,
+   congelar cupos no usados, pedir garantías o covenants y evaluar el aumento significativo del riesgo (NIIF 9; IASB, 2014); en el medio,
    seguimiento reforzado; en el bajo, el proceso normal.
 4. Actuar un año antes reduce la **exposición** y la **pérdida dado el incumplimiento** de las empresas que efectivamente caen.
    La pérdida evitada se estima como *deuda en riesgo anticipada × participación del banco × pérdida dado el incumplimiento ×
@@ -225,7 +235,7 @@ al., 2014).
 | Cascarino, Moscatelli y Parlapiano (2022) | Árboles explicables para el incumplimiento de empresas italianas; liquidez y endeudamiento pesan más en malas condiciones | Explicación por empresa (SHAP) como requisito del comité |
 | Caicedo Carrero y Roque (2025) | Modelo de Zavgren en 734 constructoras colombianas (2018-2022): más del 80 % en zona de quiebra | Los modelos genéricos no discriminan en construcción: hace falta reestimar |
 | Stein (2005); Blöchlinger y Leippold (2006) | El poder discriminante de un modelo tiene valor económico medible en precio y pérdida | Base del estudio financiero (sección 9) |
-| EBA (2020), BCE (2017), Superfinanciera (SARC) | Los supervisores esperan indicadores de alerta temprana y listas de vigilancia | Justificación regulatoria del producto |
+| European Banking Authority (2020); Banco Central Europeo (2017); Superintendencia Financiera de Colombia (2008) | Los supervisores esperan indicadores de alerta temprana y listas de vigilancia | Justificación regulatoria del producto |
 
 **Vacío que aborda el proyecto.** No se encontró, para la cadena de valor inmobiliaria en Colombia, un sistema que combine
 estados financieros públicos, validación fuera de tiempo sin fuga, una métrica de negocio con capacidad de revisión fija y un
@@ -411,14 +421,14 @@ requiere datos internos de exposición y garantías, y queda como siguiente nive
 
 **Factores de selección del método.** Se eligieron métodos que cumplen cuatro condiciones: (i) **exactitud en eventos raros**
 (0,66 % de prevalencia, 41 a 64 eventos por año de prueba), (ii) **relevancia** frente a la decisión (ordenar con capacidad
-fija), (iii) **explicabilidad** ante el comité y el supervisor (requerimiento básico B1; SARC y SR 11-7) y (iv) **viabilidad**
+fija), (iii) **explicabilidad** ante el comité y el supervisor (requerimiento básico B1; SARC y SR 11-7 de Board of Governors of the Federal Reserve System, 2011) y (iv) **viabilidad**
 con el número de eventos (se descartan las redes profundas).
 
 *Tabla 12. Modelos preseleccionados*
 
 | Papel | Modelo | Por qué |
 |-------------|---------------------------------------|-------------------------------------------------|
-| Candidato principal | Árboles potenciados por gradiente (profundidad 3, 300 iteraciones, pesos balanceados) con explicación SHAP | Captura relaciones no lineales entre razones (Barboza et al., 2017; Jones et al., 2017); en la retroprueba es el único que cumple las tres metas de negocio y el más estable en 2024 |
+| Candidato principal | Árboles potenciados por gradiente (profundidad 3, 300 iteraciones, pesos balanceados) con explicación SHAP (Lundberg y Lee, 2017) | Captura relaciones no lineales entre razones (Barboza et al., 2017; Jones et al., 2017); en la retroprueba es el único que cumple las tres metas de negocio y el más estable en 2024 |
 | Alternativa explicable | Regresión logística regularizada de riesgo discreto (Shumway, 2001) | Coeficientes que el comité lee directamente; anticipa más deuda en la mediana (89 %); campeón de respaldo y referencia de validación |
 | Líneas base | Z″ de Altman, Hartzell y Peck (1995), O-score de Ohlson (1980) con sus coeficientes originales y regla de apalancamiento | Representan la práctica actual y la literatura clásica; miden la mejora |
 
@@ -508,7 +518,7 @@ la operación (sinergia ejecución-control). Sigue el ciclo DMAIC: **definir** l
 | AUC y AUC-PR | Anual | AUC 0,80; AUC-PR 4 veces la prevalencia | Validación independiente | Revisar variables; recalibrar | Informe de validación |
 | Alertas por evento (M3) | Trimestral | 32 o menos | Comité de riesgo | Ajustar el tamaño de la lista | Curva de la Figura 3 actualizada |
 | Estabilidad de la población (PSI del puntaje y de cada razón) | Cada publicación de estados (anual) y cada corte de insolvencia | 0,10 alerta; 0,25 acción | Analista de modelos | Sobre 0,25: revisar datos y reentrenar | Reporte de PSI por variable |
-| Calibración (eventos esperados frente a observados) | Anual | Pendiente entre 0,8 y 1,2 | Analista de modelos | Recalibrar con Platt | Prueba de Hosmer-Lemeshow o pendiente |
+| Calibración (eventos esperados frente a observados) | Anual | Pendiente entre 0,8 y 1,2 | Analista de modelos | Recalibrar con Platt (1999) | Prueba de Hosmer y Lemeshow (2013) o pendiente |
 | Calidad de datos (conteos, columnas, NIT sin cruce, fechas de admisión faltantes) | Cada descarga | Conteos esperados del instructivo; cobertura de fecha de admisión 95 % o más | Ingeniero de datos | Detener la actualización y corregir | Pruebas automáticas del cargue |
 | Uso de la lista (alertas atendidas, decisiones tomadas) | Mensual | 75 % de las alertas altas atendidas en 30 días | Líder funcional | Capacitación y ajuste del flujo | Bitácora del comité |
 | Deuda en riesgo anticipada (M1) | Anual | 10 puntos sobre la regla actual | Patrocinador | Revisar el valor del sistema | Retroprueba de deuda |
@@ -602,19 +612,12 @@ la entrega formal del repositorio, los manuales y el plan de mantenimiento.
 
 # 10. Beneficios esperados revisados
 
-> **Por completar: Pablo (1 página).** Revisar los beneficios que se plantearon al inicio con lo que hoy se sabe:
->
-> - **Cuantitativos:** pérdida evitada, VPN y relación beneficio/costo de la Tabla 17 (sección 9) y el Anexo D. Comparar con lo
->   que se esperaba antes (77 % de deuda anticipada con 60 eventos; no se sostuvo) y explicar por qué la cifra nueva es más
->   confiable (origen móvil completo, sin fuga, incremental frente al proceso actual, sin el caso atípico de 2020).
-> - **Operativos:** 30 alertas por insolvencia capturada en lugar de 55 (casi la mitad de revisiones inútiles); 56,5 % de las
->   insolvencias con un año de aviso en lugar de 31 %.
-> - **Cualitativos:** seguimiento preventivo en lugar de reactivo; cumplimiento de lo que esperan el SARC y la NIIF 9 (aumento
->   significativo del riesgo); decisiones documentadas y explicables; capacidad replicable para otros sectores.
-> - **Beneficios que ya no se esperan** y por qué: valor de referencia de inmuebles e índice territorial (sin datos
->   suficientes), contexto del mercado de vivienda (no aportó en la prueba).
-> - Una línea sobre quién gana y quién asume costos (constructoras sanas: mejores condiciones; empresas con alerta: más
->   exigencias).
+> **POR COMPLETAR. Beneficios esperados revisados (una página).** Revisar los beneficios planteados al inicio con lo que hoy se sabe:
+> cuantitativos (pérdida evitada, VPN y relación beneficio/costo de la Tabla 17 y el Anexo D; comparar con el 77 % de deuda
+> anticipada que se esperaba con 60 eventos y explicar por qué la cifra nueva es más confiable); operativos (30 alertas por
+> insolvencia capturada en lugar de 55; 56,5 % de las insolvencias con aviso en lugar de 31 %); cualitativos (seguimiento
+> preventivo, cumplimiento del SARC y la NIIF 9, decisiones explicables, capacidad replicable); beneficios que ya no se esperan
+> (valor de referencia de inmuebles e índice territorial) y quién gana y quién asume costos.
 
 # 11. Cronograma ajustado
 
@@ -644,7 +647,7 @@ consumieron la holgura prevista.
 
 | Fase | Fechas | Entregable | Responsable | Criterio para pasar a la siguiente |
 |-----------------|---------------|------------------------|--------------------|--------------------|
-| Integración y validación independiente | abr-jun 2027 | Modelo en el sistema de seguimiento; informe de validación (SR 11-7, SARC) | Tecnología del banco con Miguel Ángel; área de validación de modelos | Validación aprobada |
+| Integración y validación independiente | abr-jun 2027 | Modelo en el sistema de seguimiento; informe de validación (Board of Governors of the Federal Reserve System, 2011; SARC) | Tecnología del banco con Miguel Ángel; área de validación de modelos | Validación aprobada |
 | Entrenamiento | jun 2027 | Comité, analistas y equipo técnico capacitados | Pablo con el líder funcional de riesgo | 100 % de los usuarios capacitados |
 | Modo sombra | jul-dic 2027 | Comparación con el proceso actual | Analista de modelos del banco con Camilo | Criterios de la Tabla 16 con datos internos |
 | Piloto campeón-retador | ene-mar 2028 | Resultado contra grupo de control | Vicepresidencia de riesgo | Pérdida o anticipación mejor que el grupo de control |
@@ -655,11 +658,9 @@ y alcance (cadena de valor inmobiliaria; todas las industrias solo si se aprueba
 
 # 12. Conclusiones
 
-> **Por completar: Diana Marcela (media página).** Tres o cuatro ideas: (1) el problema de negocio y su tamaño; (2) qué
-> demuestran los datos públicos (el candidato captura el 56,5 % de las insolvencias con un año de anticipación, frente al 31 %
-> del proceso actual, sin fuga); (3) por qué vale la pena (VPN y adopción mínima, sección 9) y qué lo pone en riesgo (adopción,
-> cambio de régimen, datos internos ausentes); (4) qué sigue (construcción en el siguiente curso y piloto en el banco).
-> Mantener presente el concepto de negocio, como pidió la profesora.
+> **POR COMPLETAR. Conclusiones (media página).** El problema de negocio y su tamaño; qué demuestran los datos públicos (56,5 %
+> de las insolvencias con un año de aviso frente a 31 % del proceso actual, sin fuga); por qué vale la pena (VPN y adopción
+> mínima) y qué lo pone en riesgo (adopción, cambio de régimen, datos internos ausentes); qué sigue (construcción y piloto).
 
 # Referencias
 
@@ -672,11 +673,15 @@ Banco Central Europeo. (2017). *Guidance to banks on non-performing loans*. ECB 
 
 Banco de la República. (2025). *Análisis de la cartera y del mercado inmobiliario en Colombia* (Informe especial de estabilidad financiera, abril de 2025).
 
+Banco Mundial. (2020). *Doing Business 2020: Comparing business regulation in 190 economies*. World Bank.
+
 Barboza, F., Kimura, H., & Altman, E. (2017). Machine learning models and bankruptcy prediction. *Expert Systems with
 Applications, 83*, 405-417.
 
 Blöchlinger, A., & Leippold, M. (2006). Economic benefit of powerful credit scoring. *Journal of Banking & Finance, 30*(3),
 851-873.
+
+Board of Governors of the Federal Reserve System. (2011). *Supervisory guidance on model risk management* (SR 11-7).
 
 Caicedo Carrero, A., & Roque, D. I. (2025). Application of the Zavgren model for assessing financial insolvency in the
 construction industry (2018-2022). *Revista CEA, 11*(26).
@@ -696,11 +701,15 @@ Forbes Colombia. (2026, 23 de junio). Nuevo gobierno recibirá un sector de vivi
 
 Hillson, D. (2002). Use a risk breakdown structure (RBS) to understand your risks. En *Proceedings of the Project Management Institute Annual Seminars & Symposium*. Project Management Institute.
 
+Hosmer, D. W., Lemeshow, S., & Sturdivant, R. X. (2013). *Applied logistic regression* (3.ª ed.). Wiley.
+
 IBM. (2020a). Granularity in the data warehouse. En *Building the data warehouse*. O’Reilly.
 
 IBM. (2020b). *The valuation of data*. IBM Garage practices.
 
 INFORMS. (2014). *Certified Analytics Professional (CAP) examination study guide*. INFORMS.
+
+International Accounting Standards Board [IASB]. (2014). *NIIF 9 Instrumentos financieros*. IFRS Foundation.
 
 James, M. (2018). *Project management: A common sense guide to the PMBOK, part one. Framework and schedule*. Momentum Press Engineering.
 
@@ -712,6 +721,8 @@ Kano, N., Seraku, N., Takahashi, F., & Tsuji, S. (1984). Attractive quality and 
 Lessmann, S., Baesens, B., Seow, H.-V., & Thomas, L. C. (2015). Benchmarking state-of-the-art classification algorithms for
 credit scoring: An update of research. *European Journal of Operational Research, 247*(1), 124-136.
 
+Lundberg, S. M., & Lee, S.-I. (2017). A unified approach to interpreting model predictions. *Advances in Neural Information Processing Systems, 30*, 4765-4774.
+
 Machado, M., Chen, D., & Osterrieder, J. (2025). Forecasting commercial customers' credit risk through early warning signals
 data. *Decision Analytics Journal*.
 
@@ -722,6 +733,8 @@ Moscatelli, M., Narizzano, S., Parlapiano, F., & Viggiano, G. (2019). *Corporate
 
 Ohlson, J. A. (1980). Financial ratios and the probabilistic prediction of bankruptcy. *Journal of Accounting Research,
 18*(1), 109-131.
+
+Platt, J. (1999). Probabilistic outputs for support vector machines and comparisons to regularized likelihood methods. En *Advances in large margin classifiers* (pp. 61-74). MIT Press.
 
 Roberts, D. R., et al. (2017). Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic
 structure. *Ecography, 40*(8), 913-929.
@@ -886,7 +899,7 @@ En 2020 una sola obra civil concentra el 92 % de la deuda de las empresas con ev
 | Supuesto | Valor | Fuente o razón |
 |-------------------|----------|---------------------------------------|
 | Participación del banco en la cartera de la cadena | 12 % | Banco grande de referencia; sensibilidad de 6 % a 20 % |
-| Pérdida dado el incumplimiento | 45 % | Rango de 30 % a 60 %; recuperación de 68,7 centavos por dólar en Colombia (Banco Mundial, *Doing Business 2020*) implica cerca de 31 % |
+| Pérdida dado el incumplimiento | 45 % | Rango de 30 % a 60 %; recuperación de 68,7 centavos por dólar en Colombia (Banco Mundial, 2020) implica cerca de 31 % |
 | Fracción de la pérdida mitigable al actuar un año antes | 20 % | Rango de 10 % a 30 %; McKinsey (2012) reporta reducciones de provisiones de 10 % a 20 % con mejor monitoreo |
 | Adopción (alertas sobre las que el comité actúa) | 75 % | Sensibilidad de 25 % a 100 % (Figura 5) |
 | Revisión de cada alerta | 6 h a $60.000 | Tarifa usada en todo el proyecto |

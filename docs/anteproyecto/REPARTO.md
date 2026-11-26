@@ -16,7 +16,16 @@ Máximo **20 páginas sin contar referencias ni anexos**. La carta del proyecto 
 La instrucción de la profesora (sesión del 16 de noviembre): un solo documento que cuente las Guías 1 a 5 como una historia, con
 toda la retroalimentación aplicada, sin pegar las guías y sin nombrarlas ("Guía 1", "Guía 2"...) en el texto.
 
-## Estado al 25 de noviembre de 2026, 21:00
+## Estado final (25 de noviembre de 2026, noche)
+
+Terminado. Diana escribió el resumen, los beneficios revisados (sección 10) y las conclusiones en el Word y subió el PDF; luego
+Camilo aplicó las correcciones finales sobre ese mismo Word: índice actualizado, portada con nombres completos y tutora,
+referencias en APA (Inmon, 2005 en lugar de "IBM, 2020a"; Roberts et al., 2017 con todos los autores y DOI) y punto y coma
+entre citas múltiples. Resultado en `entregas/anteproyecto/`: PDF de 28 páginas; cuerpo de la página 1 a la 20 (conclusiones
+en la 19 y 20, referencias desde la 20, anexos desde la 22). La versión final vive en el Word de `entregas/anteproyecto/`; el
+markdown `anteproyecto_borrador.md` quedó como el borrador previo a esas ediciones.
+
+## Estado al 25 de noviembre de 2026, 21:00 (histórico)
 
 Camilo escribió el documento completo hasta las partes de las Guías 1 a 4 y la Guía 5, con toda la retroalimentación aplicada
 (qué criterio cumple cada sección y dónde se aplicó cada comentario: [`RUBRICA.md`](RUBRICA.md)).
@@ -28,7 +37,7 @@ Camilo escribió el documento completo hasta las partes de las Guías 1 a 4 y la
 | Guía 3 (10 puntos) | 5. Riesgos (RBS, riesgos altos con acciones realizables, control de cambios); Anexo G (AMEF completa) | Hecho |
 | Guía 4 (24 puntos) | 4. Datos (calidad con claridad y formato separados, limpieza, entendimiento); Anexo B (soportes) | Hecho |
 | Guía 5 (20 puntos) | 6. Enfoque, 7. Ejecución, 8. Monitoreo y control, 9. Cierre; Anexos C a F | Hecho |
-| Elementos generales y lo que falta (8 puntos) | Portada y resumen; 10. Beneficios revisados; 12. Conclusiones | **Pendiente** (recuadros grises) |
+| Elementos generales y lo que falta (8 puntos) | Portada y resumen; 10. Beneficios revisados; 12. Conclusiones | Hecho por Diana en el Word final |
 
 El Word se genera desde `anteproyecto_borrador.md` con el formato de las entregas anteriores (Calibri 10, tablas con bordes
 negros y encabezado gris claro, sin colores) y queda en la carpeta del curso, no en el repositorio.

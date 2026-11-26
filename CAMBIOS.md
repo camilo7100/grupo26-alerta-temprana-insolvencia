@@ -2,6 +2,18 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-25 (noche): correcciones finales del anteproyecto sobre el Word de Diana (Camilo)
+- **Qué:** en `entregas/anteproyecto/Anteproyecto_Grupo26_borrador.docx` (la versión de Diana, con su resumen, sección 10 y
+  conclusiones, que se conservan) se actualizó el índice (Google Docs lo dejó con las páginas viejas y con una instrucción que
+  Word no reconocía), se completó la portada (nombres completos y tutora), se corrigió la referencia del libro de granularidad
+  (Inmon, 2005; antes "IBM, 2020a"), se escribió Roberts et al. (2017) con todos los autores y DOI como pide APA 7 y se volvió a
+  poner punto y coma entre citas múltiples dentro de un paréntesis (se habían cambiado por comas). Se regeneró
+  `Anteproyecto_Grupo26_final.pdf` con Word: 28 páginas, cuerpo de 20 (referencias desde la 20, anexos desde la 22).
+- **Por qué:** revisión final contra la rúbrica: el criterio de estructura pide todas las referencias en APA y un documento
+  ordenado; el índice desactualizado y las dos referencias mal escritas eran lo único que podía restar.
+- **Dónde:** este commit; script de corrección y verificación hechos en el PC (no se suben). README, CLAUDE.md, REPARTO.md y
+  RUBRICA.md actualizados con el estado final. El markdown del borrador se guarda tal como estaba antes de las ediciones finales.
+
 ## 2026-11-25: anteproyecto con las partes de las Guías 1 a 4 y toda la retroalimentación aplicada (Camilo)
 - **Qué:**
   - `docs/anteproyecto/anteproyecto_borrador.md`: se escribieron la sección 1 (contexto con cifras públicas, necesidad,

@@ -2,6 +2,11 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-11-25, 22:11: anteproyecto enviado en Coursera (equipo)
+- **Qué:** se envió `entregas/anteproyecto/Anteproyecto_Grupo26_final.pdf`; se descargó el archivo cargado en Coursera y su
+  huella SHA-256 coincide con la del repositorio (aa212026…). Estado: a la espera de calificación.
+- **Dónde:** Coursera, tarea "Entrega del anteproyecto"; README y REPARTO actualizados.
+
 ## 2026-11-25 (noche): correcciones finales del anteproyecto sobre el Word de Diana (Camilo)
 - **Qué:** en `entregas/anteproyecto/Anteproyecto_Grupo26_borrador.docx` (la versión de Diana, con su resumen, sección 10 y
   conclusiones, que se conservan) se actualizó el índice (Google Docs lo dejó con las páginas viejas y con una instrucción que

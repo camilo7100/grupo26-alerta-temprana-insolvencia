@@ -18,6 +18,9 @@ toda la retroalimentación aplicada, sin pegar las guías y sin nombrarlas ("Gu�
 
 ## Estado final (25 de noviembre de 2026, noche)
 
+Enviado en Coursera el 25 de noviembre a las 22:11 (pendiente de revisión). El archivo enviado es idéntico byte a byte
+al `entregas/anteproyecto/Anteproyecto_Grupo26_final.pdf` del repositorio (misma huella SHA-256).
+
 Terminado. Diana escribió el resumen, los beneficios revisados (sección 10) y las conclusiones en el Word y subió el PDF; luego
 Camilo aplicó las correcciones finales sobre ese mismo Word: índice actualizado, portada con nombres completos y tutora,
 referencias en APA (Inmon, 2005 en lugar de "IBM, 2020a"; Roberts et al., 2017 con todos los autores y DOI) y punto y coma

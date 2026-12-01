@@ -2,6 +2,16 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-12-01: el repositorio pasa a ser público (Camilo)
+- **Qué:** la visibilidad del repositorio en GitHub cambió de privado a público. No se tocó ningún archivo del código ni de las
+  entregas.
+- **Por qué:** la monitora tiene que revisar el repositorio y no podía verlo mientras era privado.
+- **Dónde:** configuración del repositorio en GitHub (`gh repo edit --visibility public`); comprobado sin iniciar sesión.
+- **Antes de abrirlo se revisó:** el historial no tiene claves ni tokens, y no se subieron datos crudos (solo tablas de
+  resultados agregados). Quedan visibles los correos de los autores de los commits y, en la salida de un notebook de la Guía 4,
+  el correo de contacto de una empresa del registro público de Supersociedades.
+- **Para deshacerlo:** `gh repo edit camilo7100/grupo26-alerta-temprana-insolvencia --visibility private --accept-visibility-change-consequences`.
+
 ## 2026-11-25 (noche): presentación y guion del video final (Camilo)
 - **Qué:** `entregas/anteproyecto/Presentacion_final_Grupo26.pptx` (la de Diana, con su estilo): sin jerga técnica (el AUC se
   cambió por la deuda anticipada, 83 % frente a 67 %; "sin fuga" por "como en la realidad"; SHAP por "explican cada alerta"),

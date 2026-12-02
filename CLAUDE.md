@@ -4,7 +4,8 @@ Anteproyecto del curso *Gerencia de Proyectos de Analytics* (MIAD, Universidad d
 Equipo de 4. Opción aprobada el 1 de noviembre de 2026: **opción A**, un sistema de alerta temprana de insolvencia para la
 cartera comercial de un banco, con datos públicos de Supersociedades. **Alcance vigente: la cadena de valor inmobiliaria**
 (constructoras e inmobiliarias más proveedores de la obra); todas las industrias es un cambio de alcance propuesto, no aprobado.
-**Ahora:** el anteproyecto (25 nov); reparto y estado en `docs/anteproyecto/REPARTO.md`.
+**Ahora:** curso terminado (anteproyecto 100 %, video final 95,50 %). Lo siguiente es Proyecto Aplicado: empezar por los
+dos ajustes de `docs/retroalimentacion/anteproyecto_calificacion_100.md`.
 
 ## Qué leer primero (en este orden)
 1. `README.md`: el centro. Cómo está todo hoy (decisión, resultados, entregas, datos, cómo colaborar).

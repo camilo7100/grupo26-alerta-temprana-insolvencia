@@ -2,6 +2,16 @@
 
 El más nuevo arriba. Por cambio: qué, por qué, dónde (commit, archivos o herramienta) y quién.
 
+## 2026-12-02: calificaciones finales del anteproyecto y del video (Camilo)
+- **Qué:** se guardaron la rúbrica y los comentarios del anteproyecto (100 %, 104/104, todo en Sobresaliente) y del video
+  final (95,50 %: solo se perdieron 4,5 puntos en calidad, por cambios de volumen y ruido en el audio). `README.md`,
+  `CLAUDE.md` y `docs/curso_y_entregas.md` quedan con el curso terminado y con los dos ajustes que la evaluadora pide para
+  Proyecto Aplicado: tratar aparte la cobertura de intereses de las empresas sin deuda y poner el criterio de pendiente de
+  calibración en la Tabla 16.
+- **Por qué:** el curso terminó y el equipo sigue con el mismo proyecto en Proyecto Aplicado.
+- **Dónde:** `docs/retroalimentacion/anteproyecto_calificacion_100.md`, `docs/retroalimentacion/video_final_calificacion_95.md`,
+  `README.md`, `CLAUDE.md`, `docs/curso_y_entregas.md` (textos de las páginas de comentarios de Coursera, 2 de diciembre).
+
 ## 2026-12-01: el repositorio pasa a ser público (Camilo)
 - **Qué:** la visibilidad del repositorio en GitHub cambió de privado a público. No se tocó ningún archivo del código ni de las
   entregas.

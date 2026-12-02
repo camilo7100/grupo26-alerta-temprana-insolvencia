@@ -3,8 +3,11 @@
 Anteproyecto del curso *Gerencia de Proyectos de Analytics* (Maestría en Inteligencia Analítica de Datos, Universidad
 de los Andes). Este archivo es **el centro**: dice cómo está todo hoy. Se corrige en su sitio cada vez que algo cambia.
 
-**Estado al 23 de noviembre de 2026:** calificadas la Guía 1 (90 %), la Guía 2 (94 %), la Guía 3 (95 %), el video de avance
-(91,25 %) y la Guía 4 (100 %). **Anteproyecto (25 nov) terminado:** documento con las Guías 1 a 5 y la retroalimentación aplicada, PDF final y su Word en
+**Estado al 2 de diciembre de 2026: curso terminado y todo calificado.** Guía 1 90 %, Guía 2 94 %, Guía 3 95 %, video de
+avance 91,25 %, Guía 4 100 %, **anteproyecto 100 %** y **video final 95,50 %** (bloque del proyecto: 96,73 %). Lo que hay que
+resolver primero en Proyecto Aplicado está en [`docs/retroalimentacion/anteproyecto_calificacion_100.md`](docs/retroalimentacion/anteproyecto_calificacion_100.md)
+(cobertura de intereses de las empresas sin deuda y criterio de calibración en la Tabla 16).
+**Anteproyecto (25 nov):** documento con las Guías 1 a 5 y la retroalimentación aplicada, PDF final y su Word en
 [`entregas/anteproyecto/`](entregas/anteproyecto/) (estado en [`docs/anteproyecto/REPARTO.md`](docs/anteproyecto/REPARTO.md);
 rúbrica oficial transcrita y dónde se cumple cada criterio en [`docs/anteproyecto/RUBRICA.md`](docs/anteproyecto/RUBRICA.md)).
 Después: video final (26 nov) y coevaluación final (29 nov). El alcance entregado en el
@@ -45,7 +48,7 @@ provisionar. Detalle completo en [`docs/proyecto.md`](docs/proyecto.md).
 | `docs/riesgos.md` | Registro de riesgos vigente (RBS, AMEF, plan de respuesta), base de la Guía 3 |
 | `docs/curso_y_entregas.md` | Qué pide cada guía, fechas, rúbricas, calificaciones y qué corregir |
 | `docs/aprendizajes_guia2.md` | Pruebas, fuentes verificadas, riesgos y literatura de la Guía 2 |
-| `docs/retroalimentacion/` | Retroalimentación completa de los evaluadores (Guías 1 a 4 y video de avance) |
+| `docs/retroalimentacion/` | Retroalimentación completa de los evaluadores (Guías 1 a 4, video de avance, anteproyecto y video final) |
 | `docs/anteproyecto/` | Borrador del anteproyecto (markdown, hasta antes de las ediciones finales en el Word), rúbrica oficial transcrita con dónde se cumple cada criterio, estado, tablas y figuras |
 | `docs/decisiones/` | Registro histórico de decisiones (por ejemplo, las cinco opciones evaluadas el 1 de noviembre) |
 | `datos/` | Instructivo de descarga de todas las fuentes, scripts y resultados ([`datos/LEEME_DATOS.md`](datos/LEEME_DATOS.md)). Los archivos de datos **no se suben**: se bajan en unos minutos con 4 comandos |
@@ -63,9 +66,9 @@ vivienda de la Guía 2 ni datos de personas.
 | 3 | RBS y AMEF (riesgos) | 1 nov, 23:59 | Entregada con el alcance del video (cadena de valor inmobiliaria, 26 riesgos); la versión de todas las industrias queda en `docs/riesgos.md` para la ampliación | `entregas/guia3/` · **95 %** |
 | Video | Avance del anteproyecto | 1 nov, 23:59 | Entregado · **91,25 %** | `docs/retroalimentacion/video_avance_calificacion_91.md` |
 | 4 | Calidad y preprocesamiento de datos (máx. 10 páginas) | 15 nov | Entregada · **100 %** | `docs/guia4/`; cuadernos en `datos/scripts/`; `docs/retroalimentacion/guia4_calificacion_100.md` |
-| Anteproyecto | Documento final (incluye la Guía 5: cierre y monitoreo) | 25 nov, 23:59 | Enviado el 25 nov a las 22:11; pendiente de calificación (PDF de 28 páginas, cuerpo de 20) | `entregas/anteproyecto/` |
-| Video final | Presentación del anteproyecto | 26 nov, 23:59 | Presentación y guion listos; falta grabar | `entregas/anteproyecto/` (presentación y guion) |
-| Coevaluación final | Individual | 29 nov, 23:59 | Por hacer | — |
+| Anteproyecto | Documento final (incluye la Guía 5: cierre y monitoreo) | 25 nov, 23:59 | Entregado · **100 %** (104/104) | `entregas/anteproyecto/`; `docs/retroalimentacion/anteproyecto_calificacion_100.md` |
+| Video final | Presentación del anteproyecto | 26 nov, 23:59 | Entregado · **95,50 %** (solo se perdió calidad de audio) | https://youtu.be/SI7agguqixI; presentación y guion en `entregas/anteproyecto/`; `docs/retroalimentacion/video_final_calificacion_95.md` |
+| Coevaluación final | Individual | 29 nov, 23:59 | 100 % (nota de Camilo) | — |
 
 ## Cómo colaboramos
 - **Primera vez:** aceptar la invitación de GitHub (llega al correo o a github.com/notifications) y clonar el repositorio

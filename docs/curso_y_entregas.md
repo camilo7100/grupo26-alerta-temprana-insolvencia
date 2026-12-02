@@ -13,9 +13,9 @@ las rúbricas y los formatos están en Coursera; aquí va lo necesario para trab
 | Video de avance del anteproyecto | 1 nov, 23:59 | **91,25 %** |
 | Coevaluación (individual) | 8 nov, 23:59 | 100 % |
 | Guía 4: preprocesamiento de datos (máx. 10 páginas) | 15 nov, 23:59 | **100 %** |
-| Anteproyecto (documento final, 40 % del proyecto; incluye el contenido de la Guía 5) | 25 nov, 23:59 | — |
-| Video final del anteproyecto | 26 nov, 23:59 | — |
-| Coevaluación final (individual) | 29 nov, 23:59 | — |
+| Anteproyecto (documento final, 40 % del proyecto; incluye el contenido de la Guía 5) | 25 nov, 23:59 | **100 %** |
+| Video final del anteproyecto | 26 nov, 23:59 | **95,50 %** |
+| Coevaluación final (individual) | 29 nov, 23:59 | 100 % |
 
 La Guía 5 (cierre y monitoreo) no se entrega aparte: su contenido va dentro del anteproyecto. Los cuestionarios son
 individuales y no se registran aquí.
@@ -82,6 +82,15 @@ guías; audio nivelado; profundizar el entendimiento de los datos en la Guía 4.
 3. calcular los percentiles de recorte y las medianas de imputación solo con los años de entrenamiento de cada ventana del
    origen móvil y aplicarlos a los de prueba (hoy se calculan sobre todo el panel: fuga de información);
 4. incluir en los anexos las tablas de calidad y de limpieza del cuaderno.
+
+**Anteproyecto (100 %: 104/104, todo en Sobresaliente).** Ajustes para Proyecto Aplicado:
+1. no imputar con la mediana la cobertura de intereses de las empresas sin deuda (su cobertura sería alta); darles un
+   tratamiento propio, por ejemplo una variable indicadora "sin deuda";
+2. agregar a la Tabla 16 de aceptación el criterio de pendiente de calibración, decir cómo se verifica después de
+   recalibrar y fijar la regla para pasar a la regresión logística si el modelo candidato no lo cumple.
+
+**Video final (95,50 %: estructura 10/10, claridad 20/20, enfoque y método 30/30, apoyos visuales 20/20, calidad 10,5/15,
+duración 5/5):** cambios de volumen y ruidos ocasionales en el audio, como en el video de avance.
 
 Guía 2: para llegar a "Sobresaliente" faltó explicar de forma completa cómo los resultados apoyan la pregunta de negocio y
 describir los recursos con detalle.
